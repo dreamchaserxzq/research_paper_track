@@ -1,0 +1,232 @@
+{
+  "run_id": "published-2026-W49",
+  "task_type": "published",
+  "started_at": "2026-11-30T01:23:48Z",
+  "completed_at": "2026-11-30T01:28:07.406Z",
+  "coverage_start": "2026-10-31T01:44:26.719Z",
+  "coverage_end": "2026-11-30T01:28:07.406Z",
+  "previous_successful_coverage_end": "2026-11-02T01:44:26.719Z",
+  "status": "degraded",
+  "digest_path": "digests/published/AI-for-PDE-正式发表周报-2026-W49.md",
+  "notes": "Targeted sweep, not exhaustive. 14 distinct reviewed titles, 13 machine candidates (9 selected, 2 pending, 2 excluded) plus Origo title-only pending despite PMLR proceedings. 12 formal-status clear (9 selected + 2 excluded + Origo), 5 core/4 extended, 4 upgrades, 5 new identities; six published and three accepted. Main NeurIPS Downloads indexed list exact titles; direct find timed out. Source gaps: direct NeurIPS virtual robots block, selective journal search; no coverage checkpoint advance.",
+  "queries": [
+    {
+      "query": "Exact-title official ICML/PMLR lookup: Transolver-3; Neural-HSS; Origo",
+      "source": "PMLR",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2602.04940",
+        "2602.18248"
+      ]
+    },
+    {
+      "query": "Exact-title official ICLR proceedings: Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physics Knowledge",
+      "source": "ICLR",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2602.15184"
+      ]
+    },
+    {
+      "query": "NeurIPS 2025 official proceedings neural operator PDE: RIGNO; Infinite Neural Operators",
+      "source": "NeurIPS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2501.19205",
+        "2510.16675"
+      ]
+    },
+    {
+      "query": "NeurIPS 2026 Downloads indexed official list: Neural Harmonic Measure Operator; Learning the Entropic Relaxation; Neural Quantum Spectral Operator Learning",
+      "source": "NeurIPS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2609.35752",
+        "2611.02458",
+        "2605.27408"
+      ]
+    },
+    {
+      "query": "NeurIPS 2026 Downloads direct find: MeshTok, Topological Neural Operators; other existing preprints",
+      "source": "NeurIPS",
+      "status": "failed",
+      "error": "Direct find returned timeout; virtual conference page blocked by robots; no negative formal-status conclusion.",
+      "candidate_ids": [
+        "2606.04366",
+        "2606.09806"
+      ]
+    },
+    {
+      "query": "Exact title arXiv matching: MeshTok; Topological Neural Operators; NHMO; NeurDE; Neural-HSS; fundamental physics; Transolver-3; quantum spectral; RIGNO; infinite NO",
+      "source": "arXiv/WebSearch",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2606.04366",
+        "2606.09806",
+        "2609.35752",
+        "2611.02458",
+        "2602.18248",
+        "2602.15184",
+        "2602.04940",
+        "2605.27408",
+        "2501.19205",
+        "2510.16675"
+      ]
+    },
+    {
+      "query": "Nature publisher November 2026 PDE neural operator/physics-informed search: operator-verified benchmark, HAM-PINN, wind speed",
+      "source": "Nature",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "10.1038/s41598-026-82031-6",
+        "10.1038/s41598-026-81879-y",
+        "10.1038/s41598-026-80497-y"
+      ]
+    },
+    {
+      "query": "JCP/CMAME Elsevier, SIAM, AIP plasma neural operator November 2026 targeted queries",
+      "source": "WebSearch",
+      "status": "failed",
+      "error": "Search returned no independently verifiable in-scope new formal candidates in this selective sweep; coverage incomplete.",
+      "candidate_ids": []
+    }
+  ],
+  "candidates": [
+    {
+      "arxiv_id": "2602.04940",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "core, 4+2+2=8/10; existing preprint formal upgrade; official publisher/proceedings; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2602.18248",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "core, 4+2+2=8/10; existing preprint formal upgrade; official publisher/proceedings; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2602.15184",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "core, 3+3+2=8/10; existing preprint formal upgrade; official publisher/proceedings; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2501.19205",
+      "doi": "10.52202/085713-5018",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "core, 4+3+2=9/10; new identity; official publisher/proceedings; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2609.35752",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "core, 3+3+2=8/10; new identity; official acceptance list; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2611.02458",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "extended, 3+1+2=6/10; new identity; official acceptance list; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2510.16675",
+      "doi": "10.52202/085713-4294",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "extended, 3+1+2=6/10; new identity; official publisher/proceedings; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2605.27408",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "extended, 3+1+1=5/10; existing preprint formal upgrade; official acceptance list; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s41598-026-82031-6",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "selected",
+      "reason": "extended, 3+2+2=7/10; new identity; official publisher/proceedings; historical/status backfill, submission date not used.",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.04366",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "pending",
+      "reason": "MeshTok：仅确认 arXiv 身份；NeurIPS 官方列表精确查找超时，保留 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.09806",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "pending",
+      "reason": "Topological Neural Operators：仅确认预印本，未取得正式接收/发表证据。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s41598-026-81879-y",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "excluded",
+      "reason": "HAM-PINN 泡沫排液及 Fokker–Planck：已在线发表，未见足够跨任务推广证据，不收录。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s41598-026-80497-y",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-11-30T01:28:07.406Z",
+      "decision": "excluded",
+      "reason": "风速多步预测：正式在线发表，当前摘要未建立明确 PDE 求解价值，不收录。",
+      "discovery_type": "backfill"
+    }
+  ]
+}
