@@ -1,0 +1,54 @@
+name: W50 one-time registry rebuild
+on:
+  push:
+    paths:
+      - .github/workflows/w50-build-once.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    if: github.repository == 'dreamchaserxzq/research_paper_track' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependency
+        run: python -m pip install 'Markdown>=3.4,<4'
+      - name: Build and validate
+        run: |
+          python scripts/papertrack.py validate-run metadata/runs/published-2026-W50.json
+          python scripts/papertrack.py build
+          python scripts/papertrack.py check
+          python -m unittest discover -s tests -p 'test_*.py' -v
+          git diff --check
+      - name: Publish only generated views
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import subprocess
+          allowed = {'metadata/papers.jsonl','metadata/paper_registry.jsonl','metadata/published_papers.jsonl','metadata/source_records.jsonl','metadata/conflicts.jsonl','metadata/run_index.jsonl','metadata/build_summary.json','seen_papers.txt','docs/DIGEST_INDEX.md','docs/PAPER_CATALOG.md','docs/RESEARCH_COMPARISON.md','docs/reports/DATA_QUALITY.md','README.md'}
+          changed = set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert changed <= allowed, changed-allowed
+          assert not subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).strip()
+          assert {'metadata/papers.jsonl','metadata/paper_registry.jsonl','metadata/published_papers.jsonl','README.md'} <= changed
+          subprocess.run(['git','add','--',*sorted(changed)],check=True)
+          PY
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git config user.name "PDE Papertrack Automation"
+          git config user.email "papertrack-actions@users.noreply.github.com"
+          git commit -m "Build W50 published registry views"
+          git push origin HEAD:refs/heads/main
+          git fetch origin main
+          git merge-base --is-ancestor HEAD FETCH_HEAD
+          git diff --exit-code HEAD FETCH_HEAD -- metadata/papers.jsonl metadata/paper_registry.jsonl metadata/published_papers.jsonl README.md docs/DIGEST_INDEX.md
+          echo "Verified W50 main at $(git rev-parse HEAD)"

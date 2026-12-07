@@ -1,0 +1,188 @@
+{
+  "run_id": "published-2026-W50",
+  "task_type": "published",
+  "started_at": "2026-12-07T01:25:12Z",
+  "completed_at": "2026-12-07T01:28:43.843Z",
+  "coverage_start": "2026-10-31T01:44:26.719Z",
+  "coverage_end": "2026-12-07T01:28:43.843Z",
+  "previous_successful_coverage_end": "2026-11-02T01:44:26.719Z",
+  "status": "degraded",
+  "queries": [
+    {
+      "query": "NeurIPS 2026 官方 Downloads：GAIA、Geometry Meets Physics、Neptuna、Compute-optimal data scaling、Distillation、Conformal Prediction 逐题匹配",
+      "source": "NeurIPS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2607.01128",
+        "2610.03363",
+        "2607.22280",
+        "2610.17221",
+        "2608.11937",
+        "2611.08409"
+      ]
+    },
+    {
+      "query": "NeurIPS 2026 Downloads MeshTok / Topological Neural Operators 精确标题检索",
+      "source": "NeurIPS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2606.04366",
+        "2606.09806"
+      ]
+    },
+    {
+      "query": "NeurIPS 2026 virtual 论文页定向查询",
+      "source": "NeurIPS",
+      "status": "failed",
+      "error": "robots.txt 阻止访问 virtual/2026；独立 Downloads 名单可查，正式论文集未找到",
+      "candidate_ids": []
+    },
+    {
+      "query": "Nature Portfolio / npj Artificial Intelligence：Spectral audit of in-context operator networks / Learning What the Operator Misses",
+      "source": "Springer Nature",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2606.02427",
+        "10.1038/s44387-026-00170-7"
+      ]
+    },
+    {
+      "query": "Crossmark 核对 residual operator diffusion 出版日期与 DOI",
+      "source": "Crossref",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "10.1038/s44387-026-00170-7"
+      ]
+    },
+    {
+      "query": "Origo ICML 2026 PMLR 及 arXiv/DOI 定向复查",
+      "source": "PMLR",
+      "status": "success",
+      "error": null,
+      "candidate_ids": []
+    },
+    {
+      "query": "Nature Computational Science / Nature Machine Intelligence 2026 近期文章列表；JCP/CMAME 等计算科学及 AIP plasma 选择性检索",
+      "source": "WebSearch",
+      "status": "success",
+      "error": null,
+      "candidate_ids": []
+    },
+    {
+      "query": "arXiv 2608.11937 / 2607.22280 直接页面访问",
+      "source": "arXiv",
+      "status": "failed",
+      "error": "直接页面不可访问；用已有登记标题、公开论文索引/项目页与会议官方名单交叉匹配",
+      "candidate_ids": [
+        "2608.11937",
+        "2607.22280"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "arxiv_id": "2607.01128",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "官方 Downloads 列名，accepted；core，published-v2 9/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2610.03363",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "官方 Downloads 列名，accepted；core，published-v2 8/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2607.22280",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "官方 Downloads 列名，accepted；core，published-v2 7/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2610.17221",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "官方 Downloads 列名，accepted；core，published-v2 8/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2608.11937",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "官方 Downloads 列名，accepted；extended，published-v2 7/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2611.08409",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "官方 Downloads 列名，accepted；extended，published-v2 7/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.02427",
+      "doi": "10.1038/s44387-026-00176-1",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "出版商正式在线日期 2026-12-02；extended，published-v2 7/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s44387-026-00170-7",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "selected",
+      "reason": "出版商正式在线日期 2026-10-29；extended，published-v2 7/10；正式状态回填/历史补录，非 arXiv 发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.04366",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "pending",
+      "reason": "官方 Downloads 定向查询未检出准确标题；不据此推断拒稿。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.09806",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-07T01:28:43.843Z",
+      "decision": "pending",
+      "reason": "官方 Downloads 定向查询未检出准确标题；保留预印本。",
+      "discovery_type": "backfill"
+    }
+  ],
+  "digest_path": "digests/published/AI-for-PDE-正式发表周报-2026-W50.md",
+  "notes": "本期 11 个去重候选（其中 Origo 缺稳定 arXiv/DOI，不进入结构化候选）；8 入选、3 pending；10 个具稳定 ID 的候选。正式已发表 2、接收 6，7 条状态升级、1 个新身份。有限检索而非全部 venue 穷尽，覆盖 degraded，不推进成功检查点。"
+}
