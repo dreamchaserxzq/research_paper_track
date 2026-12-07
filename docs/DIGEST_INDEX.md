@@ -120,6 +120,7 @@
 
 ## 正式发表周报
 
+- [AI-for-PDE-正式发表周报-2026-W50](../digests/published/AI-for-PDE-正式发表周报-2026-W50.md)
 - [AI-for-PDE-正式发表周报-2026-W49](../digests/published/AI-for-PDE-正式发表周报-2026-W49.md)
 - [AI-for-PDE-正式发表周报-2026-W48](../digests/published/AI-for-PDE-正式发表周报-2026-W48.md)
 - [AI-for-PDE-正式发表周报-2026-W47](../digests/published/AI-for-PDE-正式发表周报-2026-W47.md)

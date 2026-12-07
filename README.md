@@ -4,7 +4,7 @@
 
 [论文目录](docs/PAPER_CATALOG.md) · [重点论文对照](docs/RESEARCH_COMPARISON.md) · [全部日报与周报](docs/DIGEST_INDEX.md) · [操作说明](docs/OPERATIONS.md)
 
-当前注册表 **517** 条；去重集 **407** 个 arXiv ID；**8** 项待核验冲突。历史发表状态为记录中的声明，核验程度见各条目。
+当前注册表 **518** 条；去重集 **407** 个 arXiv ID；**8** 项待核验冲突。历史发表状态为记录中的声明，核验程度见各条目。
 
 ## 最新日报
 
@@ -31,6 +31,7 @@
 
 <!-- PUBLISHED_DIGEST_START -->
 
+- [AI-for-PDE-正式发表周报-2026-W50](digests/published/AI-for-PDE-正式发表周报-2026-W50.md)
 - [AI-for-PDE-正式发表周报-2026-W49](digests/published/AI-for-PDE-正式发表周报-2026-W49.md)
 - [AI-for-PDE-正式发表周报-2026-W48](digests/published/AI-for-PDE-正式发表周报-2026-W48.md)
 - [AI-for-PDE-正式发表周报-2026-W47](digests/published/AI-for-PDE-正式发表周报-2026-W47.md)
@@ -42,7 +43,6 @@
 - [AI-for-PDE-正式发表周报-2026-W33](digests/published/AI-for-PDE-正式发表周报-2026-W33.md)
 - [AI-for-PDE-正式发表周报-2026-W32](digests/published/AI-for-PDE-正式发表周报-2026-W32.md)
 - [AI-for-PDE-正式发表周报-2026-W31](digests/published/AI-for-PDE-正式发表周报-2026-W31.md)
-- [AI-for-PDE-正式发表周报-2026-W30](digests/published/AI-for-PDE-正式发表周报-2026-W30.md)
 
 <!-- PUBLISHED_DIGEST_END -->
 
