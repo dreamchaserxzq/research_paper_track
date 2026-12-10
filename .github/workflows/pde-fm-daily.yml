@@ -1,6 +1,9 @@
 name: PDE-FM Daily Digest
 
 on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/pde-fm-daily.yml]
   workflow_dispatch:
     inputs:
       publish:
@@ -21,7 +24,7 @@ env:
 
 jobs:
   generate:
-    if: github.repository == 'dreamchaserxzq/research_paper_track' && github.ref == 'refs/heads/main'
+    if: github.repository == 'dreamchaserxzq/research_paper_track' && github.ref == 'refs/heads/main' && (github.event_name != 'push' || (github.event_name == 'push' && github.event.head_commit.message == 'Run first PDE-FM daily digest verification'))
     runs-on: ubuntu-latest
     timeout-minutes: 35
     outputs:
@@ -132,7 +135,7 @@ jobs:
 
   publish:
     needs: generate
-    if: needs.generate.outputs.existing == 'false' && (github.event_name == 'schedule' || inputs.publish)
+    if: needs.generate.outputs.existing == 'false' && (github.event_name == 'schedule' || inputs.publish || (github.event_name == 'push' && github.event.head_commit.message == 'Run first PDE-FM daily digest verification'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
