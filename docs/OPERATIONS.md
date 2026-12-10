@@ -209,3 +209,18 @@ audit-branches 只读当前远程跟踪引用，本身不 fetch。区分“只�
 可用 `sha256sum CLAUDE.md docs/ROUTINE.md docs/ROUTINE_PUBLISHED.md docs/ROUTINE_STATUS_UPDATE.md docs/TAXONOMY.md docs/PUBLISHED_CRITERIA.md docs/OPERATIONS.md`
 生成本地指纹。后续任一依赖修改需重新比对。尚未接入的调度器与核验时间保持 unknown/null，
 不按当前时间填一个虚构的上线记录。
+
+## GitHub Actions 日报
+
+[PDE-FM Daily Digest](../.github/workflows/pde-fm-daily.yml) 在 `main` 上检出仓库并核对 `origin`。检索程序读取 TAXONOMY 的 A–D 查询，按 arXiv API 分页保留时间戳、候选和来源异常。模型依摘要评估候选。作业保留检索证据和校验过的日报产物，来源降级时保留产物供复查，成功覆盖终点由已发布的成功记录推进。
+
+为筛选作业配置仓库 Actions secret `OPENAI_API_KEY`，使用单独授权的 API 项目。生成作业以只读仓库权限运行。发布作业校验生成基线是否仍等于远程 `main`，随后执行 `build`、`check`、`validate-run` 和 `git diff --check`，按确切文件清单提交并回读。
+
+先手动生成并检查 Actions 产物，再手动发布。`publish` 默认关闭。
+
+```bash
+gh workflow run pde-fm-daily.yml --ref main -f publish=false
+gh workflow run pde-fm-daily.yml --ref main -f publish=true
+```
+
+首次发布核对 `digests/PDE-FM-日报-YYYYMMDD.md`、`metadata/inbox/daily-YYYY-MM-DD.jsonl`、`metadata/runs/daily-YYYY-MM-DD.json` 和 `run_log.md`，并记录 Actions 运行链接与远程提交。验收后切换到 UTC 01:00 的定时触发，并暂停原日报定时入口。

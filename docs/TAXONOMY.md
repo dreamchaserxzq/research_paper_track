@@ -179,3 +179,17 @@
 
 每周综合包含：新增证据、已有判断如何变化、值得检验的假设及所需对照。
 若只是新摘要而无可比较实验证据，应明确保留为待核验线索。
+
+## 六、日报作业的 arXiv API 查询
+
+日报按更新时间降序读取分页，按 UTC 时间判断首次提交和版本更新是否落入窗口。以下查询覆盖 A–D 四个方向。关键词命中后仍按上文的评分规则筛选。
+
+<!-- daily-arxiv-queries -->
+```json
+{
+  "A": "((all:\"foundation model\" OR all:pretraining OR all:\"in-context learning\") AND (all:PDE OR all:\"neural operator\" OR all:\"physics simulation\" OR all:multiphysics)) OR all:\"in-context operator learning\" OR all:\"universal PDE solver\"",
+  "B": "(all:benchmark OR all:dataset OR all:\"scaling laws\") AND (all:PDE OR all:\"neural operator\" OR all:\"scientific machine learning\" OR all:PDEBench OR all:PDEArena OR all:PDEGym OR all:multiphysics)",
+  "C": "(all:\"zero-shot\" OR all:\"few-shot\" OR all:\"fine-tuning\" OR all:\"out-of-distribution\" OR all:\"cross-geometry\" OR all:\"transfer learning\") AND (all:PDE OR all:\"neural operator\" OR all:\"operator learning\" OR all:\"physics simulation\")",
+  "D": "all:\"neural operator\" OR all:\"operator learning\" OR all:\"neural PDE solver\" OR all:\"physics-informed neural network\" OR ((all:PDE OR all:\"partial differential equation\" OR all:\"computational fluid dynamics\" OR all:\"physical simulation\") AND (all:\"machine learning\" OR all:\"deep learning\" OR all:surrogate OR all:generative OR all:\"flow matching\" OR all:\"active learning\" OR all:\"neural network\" OR all:\"reduced-order model\"))"
+}
+```
