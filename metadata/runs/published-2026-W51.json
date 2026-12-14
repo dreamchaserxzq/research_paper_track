@@ -1,0 +1,246 @@
+{
+  "run_id": "published-2026-W51",
+  "task_type": "published",
+  "started_at": "2026-12-14T01:05:06Z",
+  "completed_at": "2026-12-14T01:08:50.944Z",
+  "coverage_start": "2026-10-31T01:44:26.719Z",
+  "coverage_end": "2026-12-14T01:08:50.944Z",
+  "previous_successful_coverage_end": "2026-11-02T01:44:26.719Z",
+  "status": "degraded",
+  "queries": [
+    {
+      "query": "NeurIPS 2026 官方 Downloads 精确题名：Tadpole / DeepOSets / SPDEBench / Solver-as-Teacher / TurtLES / GeoTransolver",
+      "source": "NeurIPS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2605.15284",
+        "2512.16074",
+        "2505.18511",
+        "2611.37497",
+        "2611.09567",
+        "2512.20399"
+      ]
+    },
+    {
+      "query": "NeurIPS 2026 Downloads：MeshTok / Topological Neural Operators",
+      "source": "NeurIPS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2606.04366",
+        "2606.09806"
+      ]
+    },
+    {
+      "query": "PNAS 稳定性与感受性神经算子正式页；出版历史与 arXiv 2604.19465",
+      "source": "PNAS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2604.19465"
+      ]
+    },
+    {
+      "query": "AIP Physics of Plasmas Sherwood 专刊：漂移波湍流；Physics of Fluids Rayleigh–Taylor 与羽流",
+      "source": "AIP",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2603.05730",
+        "10.1063/5.0361124",
+        "10.1063/5.0344306"
+      ]
+    },
+    {
+      "query": "AIP 单篇漂移波正式页 / OpenReview GeoTransolver 详情访问",
+      "source": "WebSearch",
+      "status": "failed",
+      "error": "AIP 单篇页访问失败；官方专刊确认身份、作者与 DOI。OpenReview 验证页；使用官方会议名单及 arXiv 同名正文，不填写未独立核实作者。",
+      "candidate_ids": [
+        "2603.05730",
+        "2512.20399"
+      ]
+    },
+    {
+      "query": "JCP PILNO 与 Neural Networks physics-encoded convolutional neural operators：索引、DOI 出版商直读",
+      "source": "Elsevier",
+      "status": "failed",
+      "error": "DOI 解析后的出版商页访问失败；保留待确认。",
+      "candidate_ids": [
+        "2602.12706",
+        "10.1016/j.neunet.2026.109309"
+      ]
+    },
+    {
+      "query": "Nature 近期 neural operator PDE 正式文章：machine-tool worktable",
+      "source": "Springer Nature",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "10.1038/s41598-026-83590-4"
+      ]
+    },
+    {
+      "query": "ICML PMLR Origo 精确题名和稳定标识",
+      "source": "PMLR",
+      "status": "success",
+      "error": null,
+      "candidate_ids": []
+    }
+  ],
+  "candidates": [
+    {
+      "arxiv_id": "2605.15284",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 10/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2512.16074",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 9/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2505.18511",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 8/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2611.37497",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 8/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2611.09567",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 7/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2512.20399",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 8/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2604.19465",
+      "doi": "10.1073/pnas.2526451123",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "PNAS 官方证据；extended；published-v2 7/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.05730",
+      "doi": "10.1063/5.0333446",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "selected",
+      "reason": "Physics of Plasmas 官方证据；extended；published-v2 5/10；历史正式状态复查，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.04366",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "pending",
+      "reason": "官方 Downloads 无准确标题；不推断拒稿。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.09806",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "pending",
+      "reason": "官方 Downloads 未找到准确完整标题；不推断拒稿。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2602.12706",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "pending",
+      "reason": "已在正式视图，JCP DOI 一致；出版商 DOI 页面访问失败，日期暂不补填，待查正式 online 日期。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1016/j.neunet.2026.109309",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "pending",
+      "reason": "PubMed 有期刊元数据，出版商 DOI 直达失败；待查证官方详情及去重身份。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s41598-026-83590-4",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "excluded",
+      "reason": "2026-12-09 出版商在线页面；专用工作台任务，通用贡献证据不足。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1063/5.0361124",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "excluded",
+      "reason": "2026-12-02 AIP；专用非反应羽流，跨物理/几何能力未证实。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1063/5.0344306",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-14T01:08:50.944Z",
+      "decision": "excluded",
+      "reason": "2026-11-04 AIP；本次作为特定重建应用排除，可作后续领域资料。",
+      "discovery_type": "backfill"
+    }
+  ],
+  "digest_path": "digests/published/AI-for-PDE-正式发表周报-2026-W51.md",
+  "notes": "16 个显式候选，15 个稳定 ID，另 Origo 无稳定 ID 不入结构化候选。正式状态明确 13（8 入选、3 排除、Origo 与已有正式 PILNO）；5 状态升级、3 新身份；5 pending。原始数指整理后逐题审查的候选，不代表搜索引擎全部返回。选择性覆盖，不推进检查点。"
+}
