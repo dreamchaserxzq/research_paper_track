@@ -103,7 +103,7 @@
       "status": "success",
       "error": null,
       "candidate_ids": [
-        "10.1137/26M1841495"
+        "10.1137/26m1841495"
       ]
     },
     {
@@ -344,7 +344,7 @@
     },
     {
       "arxiv_id": null,
-      "doi": "10.1137/26M1841495",
+      "doi": "10.1137/26m1841495",
       "submitted_at": null,
       "updated_at": null,
       "discovered_at": "2026-12-21T01:45:53.577Z",
@@ -374,5 +374,5 @@
     }
   ],
   "digest_path": "digests/published/AI-for-PDE-正式发表周报-2026-W52.md",
-  "notes": "25 个逐题审查的去重候选（24 个稳定 ID + Origo）；7 入选（4 core、3 extended；5 accepted、2 published；1 已有预印本升级、6 新身份），13 正式状态明确（7 入选、5 排除含 CFO 已入库、Origo）；13 pending（12 有 ID、Origo 无 ID）。原始候选数不是搜索引擎返回总量。选择性检索，不推进 W45 成功覆盖终点。"
+  "notes": "25 个逐题审查的去重候选（24 个稳定 ID + Origo）；7 入选（4 core、3 extended；5 accepted、2 published；1 已有预印本升级、6 新身份），13 正式状态明确（7 入选、5 排除含 CFO 已入库、Origo）；13 pending（12 有 ID、Origo 无 ID）。原始候选数不是搜索引擎返回总量。选择性检索，不推进 W45 成功覆盖终点。 首次生成校验发现 SISC DOI 查询别名含大写 M；重试仅规范化 DOI 查询/候选标识，未增加候选或更改正式证据。"
 }

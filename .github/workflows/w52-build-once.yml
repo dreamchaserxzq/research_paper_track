@@ -68,3 +68,5 @@ jobs:
           git merge-base --is-ancestor HEAD FETCH_HEAD
           git diff --exit-code HEAD FETCH_HEAD -- metadata/papers.jsonl metadata/paper_registry.jsonl metadata/published_papers.jsonl README.md metadata/inbox/2026-12-21-published.jsonl metadata/runs/published-2026-W52.json "digests/published/AI-for-PDE-正式发表周报-2026-W52.md"
           echo "Verified W52 generated views on main at $(git rev-parse HEAD)"
+
+# Retry after DOI alias case normalization.
