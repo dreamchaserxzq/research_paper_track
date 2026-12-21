@@ -1,0 +1,70 @@
+name: W52 one-time registry rebuild
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/w52-build-once.yml']
+permissions:
+  contents: write
+concurrency:
+  group: w52-one-time-registry-rebuild
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    if: github.repository == 'dreamchaserxzq/research_paper_track'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Confirm repository and install test dependency
+        run: |
+          test "$(git remote get-url origin)" = "https://github.com/dreamchaserxzq/research_paper_track" || test "$(git remote get-url origin)" = "https://github.com/dreamchaserxzq/research_paper_track.git"
+          python -m pip install 'Markdown>=3.4,<4'
+      - name: Validate run, build and check
+        run: |
+          python scripts/papertrack.py validate-run metadata/runs/published-2026-W52.json
+          python scripts/papertrack.py build
+          python scripts/papertrack.py check
+          python -m unittest discover -s tests -p 'test_*.py' -v
+          python scripts/papertrack.py build
+          git diff --check
+      - name: Verify exact generated-file scope and publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          allowed = {'metadata/papers.jsonl','metadata/paper_registry.jsonl','metadata/published_papers.jsonl','metadata/source_records.jsonl','metadata/conflicts.jsonl','metadata/run_index.jsonl','metadata/build_summary.json','seen_papers.txt','docs/DIGEST_INDEX.md','docs/PAPER_CATALOG.md','docs/RESEARCH_COMPARISON.md','docs/reports/DATA_QUALITY.md','README.md'}
+          changed = set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          untracked = subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).splitlines()
+          required = {'metadata/papers.jsonl','metadata/paper_registry.jsonl','metadata/published_papers.jsonl','metadata/run_index.jsonl','README.md'}
+          if changed - allowed or untracked or not required <= changed:
+              raise SystemExit(f'Unexpected generated scope: {changed}, untracked={untracked}')
+          events=[json.loads(l) for l in Path('metadata/inbox/2026-12-21-published.jsonl').read_text().splitlines()]
+          rows=[json.loads(l) for l in Path('metadata/published_papers.jsonl').read_text().splitlines()]
+          for e in events:
+              p=e['paper']
+              hits=[r for r in rows if r['arxiv_id']==p['arxiv_id']]
+              assert len(hits)==1 and hits[0]['status']==p['status'] and hits[0]['verification']=='source_checked',p['title']
+          print('Validated W52 events:',len(events))
+          subprocess.run(['git','add','--',*sorted(changed)],check=True)
+          PY
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git config user.name "PDE Papertrack Automation"
+          git config user.email "papertrack-actions@users.noreply.github.com"
+          git commit -m "Build W52 published registry views"
+          git push origin HEAD:refs/heads/main
+          git fetch origin main
+          git merge-base --is-ancestor HEAD FETCH_HEAD
+          git diff --exit-code HEAD FETCH_HEAD -- metadata/papers.jsonl metadata/paper_registry.jsonl metadata/published_papers.jsonl README.md metadata/inbox/2026-12-21-published.jsonl metadata/runs/published-2026-W52.json "digests/published/AI-for-PDE-正式发表周报-2026-W52.md"
+          echo "Verified W52 generated views on main at $(git rev-parse HEAD)"

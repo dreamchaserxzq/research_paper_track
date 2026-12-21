@@ -1,0 +1,378 @@
+{
+  "run_id": "published-2026-W52",
+  "task_type": "published",
+  "started_at": "2026-12-21T01:39:23Z",
+  "completed_at": "2026-12-21T01:45:53.577Z",
+  "coverage_start": "2026-10-31T01:44:26.719Z",
+  "coverage_end": "2026-12-21T01:45:53.577Z",
+  "previous_successful_coverage_end": "2026-11-02T01:44:26.719Z",
+  "status": "degraded",
+  "queries": [
+    {
+      "query": "NeurIPS 2026 Downloads：精确标题查找 ACT、GIST、d+1 Embedding Evolution、SNO、DerivOpt；并复查 Tokeniser、LegONet、UniFluids、CompNO、Schwarz、Autoregression-Free、Chain of Operators、MeshTok、Topological Neural Operators",
+      "source": "NeurIPS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2605.06203",
+        "2603.16849",
+        "2505.11766",
+        "2605.15881",
+        "2603.29224",
+        "2603.05598",
+        "2603.07882",
+        "2603.22309",
+        "2605.11691",
+        "2605.12343",
+        "2605.25413",
+        "2606.12318",
+        "2606.04366",
+        "2606.09806"
+      ]
+    },
+    {
+      "query": "NeurIPS virtual 2026 论文页及 proceedings 查询",
+      "source": "NeurIPS",
+      "status": "failed",
+      "error": "virtual 页面 robots 拦截；未取得新增论文正式 proceedings，按官方名单仅记录 accepted。",
+      "candidate_ids": []
+    },
+    {
+      "query": "AAAI-27 官方接受名单及 KNO 题名；arXiv 2608.10234 直接页",
+      "source": "AAAI / arXiv",
+      "status": "failed",
+      "error": "官方会议日程没有论文级决定；arXiv 直读失败，镜像为作者线索而非正式证据。",
+      "candidate_ids": [
+        "2608.10234"
+      ]
+    },
+    {
+      "query": "Nature 2026 年 12 月 neural operator/PDE：EUV PINO、墙体热排序、黏弹性 PINN",
+      "source": "Springer Nature",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2607.25330",
+        "10.1038/s41598-026-81498-7",
+        "10.1038/s41598-026-75792-7"
+      ]
+    },
+    {
+      "query": "Nature 两篇专用应用详细页面直读",
+      "source": "Springer Nature",
+      "status": "failed",
+      "error": "搜索可见出版元数据，详情直读失败；不写入。",
+      "candidate_ids": [
+        "10.1038/s41598-026-81498-7",
+        "10.1038/s41598-026-75792-7"
+      ]
+    },
+    {
+      "query": "JCP 近期论文：conditional neural Whitney forms、diffusion maps kernel ridge regression；Scilit/arXiv 匹配",
+      "source": "Scilit / arXiv",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2508.06981",
+        "2512.17203"
+      ]
+    },
+    {
+      "query": "JCP DOI 10.1016/j.jcp.2026.115631、10.1016/j.jcp.2026.115675 出版商直达",
+      "source": "Elsevier",
+      "status": "failed",
+      "error": "DOI 页面不可访问；不将索引或未来卷期日期作为已在线发表证据。",
+      "candidate_ids": [
+        "2508.06981",
+        "2512.17203"
+      ]
+    },
+    {
+      "query": "IOP/AIP 近期 neural operator/PDE，SNOW 与 LARC-K 官方 meta 页面",
+      "source": "IOP / AAS",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2610.05657",
+        "10.1088/2632-2153/aebd3a"
+      ]
+    },
+    {
+      "query": "SIAM SISC / Cambridge / APS / Elsevier：2026-12-13 后科学计算、PDE、neural operator；GPE 官方页",
+      "source": "SIAM / WebSearch",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "10.1137/26M1841495"
+      ]
+    },
+    {
+      "query": "ICLR/JMLR/TMLR 近期 PDE operator 查询；CFO ICLR proceedings；ICML PMLR Origo 稳定身份查询",
+      "source": "ICLR / JMLR / PMLR",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2512.05297"
+      ]
+    },
+    {
+      "query": "arXiv 精确 ID 核对及作者/机构交叉核对：ACT、GIST、d+1、SNO、DerivOpt、EUV、SNOW",
+      "source": "arXiv / IBM / RIKEN",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2605.06203",
+        "2603.16849",
+        "2505.11766",
+        "2605.15881",
+        "2603.29224",
+        "2607.25330",
+        "2610.05657"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "arxiv_id": "2605.06203",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 7/10；正式状态历史复查/补录，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.16849",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 9/10；正式状态历史复查/补录，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2505.11766",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 8/10；正式状态历史复查/补录，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2605.15881",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；core；published-v2 8/10；正式状态历史复查/补录，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.29224",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "selected",
+      "reason": "NeurIPS 2026 官方证据；extended；published-v2 7/10；正式状态历史复查/补录，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2607.25330",
+      "doi": "10.1038/s41598-026-82594-4",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "selected",
+      "reason": "Scientific Reports 官方证据；extended；published-v2 6/10；正式状态历史复查/补录，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2610.05657",
+      "doi": "10.3847/2041-8213/aec447",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "selected",
+      "reason": "The Astrophysical Journal Letters 官方证据；extended；published-v2 5/10；正式状态历史复查/补录，非 arXiv 新发现窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.05598",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "On the Value of Tokeniser Pretraining in Physics Foundation Models：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.07882",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "LegONet：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.22309",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "UniFluids：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2605.11691",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "CompNO：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2605.12343",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "Neural-Schwarz Tiling：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2605.25413",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "Autoregression-Free Neural Operators：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.12318",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "Harness In-Context Operator Learning with Chain of Operators：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.04366",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "MeshTok：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.09806",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "Topological Neural Operators：本次 NeurIPS Downloads 查找未得到准确完整题名/独立接收证据；不据此推断拒稿，保持原 preprint。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2608.10234",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "KNO：arXiv 镜像声称 AAAI 2027 接收（2026-12-15/16 更新），AAAI 官网只有会议日程，未找到论文级官方决定；直接 arXiv 页面不可读。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2508.06981",
+      "doi": "10.1016/j.jcp.2026.115631",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "Conditional Neural Whitney Forms：Scilit 索引 2026-12-13、JCP 2027-03 卷期及 DOI 10.1016/j.jcp.2026.115631；出版商直达失败，正式 online 日期与身份需核实。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2512.17203",
+      "doi": "10.1016/j.jcp.2026.115675",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "pending",
+      "reason": "DM-KRR：Scilit 索引 2026-12-13、JCP 2027-03 卷期及 DOI 10.1016/j.jcp.2026.115675；出版商直达失败，不用索引日期代替出版日期。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s41598-026-81498-7",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "excluded",
+      "reason": "2026-12-17 Scientific Reports 官方搜索结果；单一建筑墙体热排序应用，未证明方法跨任务贡献。直接页面访问受限，不纳入。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s41598-026-75792-7",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "excluded",
+      "reason": "2026-12-16 Scientific Reports 官方搜索结果；单一黏弹性边值问题的 PINN 对照，无充分推广证据。直接页面访问受限，不纳入。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1137/26M1841495",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "excluded",
+      "reason": "2026-12-16 SISC 官方页；投影 Sobolev 自然梯度求 Gross–Pitaevskii 基态，结构约束有价值，但本次未证实跨 PDE 或通用算子价值。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1088/2632-2153/aebd3a",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "excluded",
+      "reason": "2026-12-11 MLST 官方元数据；二维对流扩散逆源重建，特定逆问题，通用正向求解贡献证据不足。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2512.05297",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-21T01:45:53.577Z",
+      "decision": "excluded",
+      "reason": "CFO：ICLR 2026 官方论文集确认；最新统一表已有 published/ICLR 2026，不重复入库。",
+      "discovery_type": "backfill"
+    }
+  ],
+  "digest_path": "digests/published/AI-for-PDE-正式发表周报-2026-W52.md",
+  "notes": "25 个逐题审查的去重候选（24 个稳定 ID + Origo）；7 入选（4 core、3 extended；5 accepted、2 published；1 已有预印本升级、6 新身份），13 正式状态明确（7 入选、5 排除含 CFO 已入库、Origo）；13 pending（12 有 ID、Origo 无 ID）。原始候选数不是搜索引擎返回总量。选择性检索，不推进 W45 成功覆盖终点。"
+}
