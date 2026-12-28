@@ -57,6 +57,7 @@
 | Neural Preconditioning Operator for Efficient PDE Solves | [2502.01337](https://arxiv.org/abs/2502.01337) | unknown | accepted | legacy_unverified |
 | A Multimodal PDE Foundation Model for Prediction and Scientific Text Descriptions | [2502.06026](https://arxiv.org/abs/2502.06026) | A | preprint | legacy_unverified |
 | 5D Neural Surrogates for Nonlinear Gyrokinetic Simulations of Plasma Turbulence | [2502.07469](https://arxiv.org/abs/2502.07469) | unknown | preprint | legacy_unverified |
+| Tensor Parametric Hamiltonian Operator Inference | [2502.10888](https://arxiv.org/abs/2502.10888) | unknown | published | source_checked |
 | Neural Operator Surrogate Models of Plasma Edge Simulations: Feasibility and Data Efficiency | [2502.17386](https://arxiv.org/abs/2502.17386) | unknown | preprint | legacy_unverified |
 | Particle-Based Plasma Simulation Using a Graph Neural Network | [2503.00274](https://arxiv.org/abs/2503.00274) | unknown | preprint | legacy_unverified |
 | Active operator learning with predictive uncertainty quantification for partial differential equations | [2503.03178](https://arxiv.org/abs/2503.03178) | unknown | published | legacy_unverified |
@@ -106,6 +107,7 @@
 | When Network Architecture Meets Physics: Deep Operator Learning for Coupled Multiphysics | [2507.03660](https://arxiv.org/abs/2507.03660) | unknown | preprint | legacy_unverified |
 | Physics-informed neural networks and neural operators for a study of EUV electromagnetic wave diffraction from a lithography mask | [2507.04153](https://arxiv.org/abs/2507.04153) | unknown | preprint | legacy_unverified |
 | Overtone: Cyclic Patch Modulation for Clean, Efficient, and Flexible Physics Emulators | [2507.09264](https://arxiv.org/abs/2507.09264) | A | preprint | legacy_unverified |
+| RONOM: Reduced-Order Neural Operator Modeling | [2507.12814](https://arxiv.org/abs/2507.12814) | unknown | published | source_checked |
 | PDEformer-2: A Versatile Foundation Model for Two-Dimensional Partial Differential Equations | [2507.15409](https://arxiv.org/abs/2507.15409) | unknown | preprint | legacy_unverified |
 | Efficient Dataset Construction using Active Learning and Uncertainty-Aware Neural Networks for Plasma Turbulent Transport Surrogate Models | [2507.15976](https://arxiv.org/abs/2507.15976) | unknown | preprint | legacy_unverified |
 | Surrogate Modeling of Landau Damping with Deep Operator Networks | [2507.16960](https://arxiv.org/abs/2507.16960) | unknown | preprint | legacy_unverified |
@@ -316,6 +318,7 @@
 | BRICKS: Compositional Neural Markov Kernels for Zero-Shot Radiation-Matter Simulation | [2605.06591](https://arxiv.org/abs/2605.06591) | unknown | preprint | legacy_unverified |
 | Physics-informed operator learning for transferable energy-dissipative microstructure dynamics | [2605.07279](https://arxiv.org/abs/2605.07279) | unknown | preprint | legacy_unverified |
 | When Attention Beats Fourier: Multi-Scale Transformers for PDE Solving on Irregular Domains | [2605.08318](https://arxiv.org/abs/2605.08318) | unknown | preprint | legacy_unverified |
+| A meshfree exterior calculus for generalizable and data-efficient learning of physics from point clouds | [2605.08436](https://arxiv.org/abs/2605.08436) | unknown | accepted | source_checked |
 | CATO: Charted Attention for Neural PDE Operators | [2605.09016](https://arxiv.org/abs/2605.09016) | A, D | preprint | legacy_unverified |
 | Practical Scaling Laws: Converting Compute into Performance in a Data-Constrained World | [2605.09189](https://arxiv.org/abs/2605.09189) | B | preprint | legacy_unverified |
 | HS-FNO: History-Space Fourier Neural Operator for Non-Markovian Partial Differential Equations | [2605.09523](https://arxiv.org/abs/2605.09523) | unknown | preprint | legacy_unverified |
@@ -439,6 +442,7 @@
 | Beyond Simulation: Retain-and-Repair Neural Operators for Real-World Adaptation | [2609.39387](https://arxiv.org/abs/2609.39387) | C | preprint | source_checked |
 | SPEAR: A Spectral-Disentangled MoE Neural Operator with Knowledge-Guided Expert Aggregation for Large-Scale PDE Pretraining | [2610.03265](https://arxiv.org/abs/2610.03265) | A, C | preprint | source_checked |
 | Geometry Meets Physics: Data-Efficient Pre-Training for Unstructured Neural PDE Solvers | [2610.03363](https://arxiv.org/abs/2610.03363) | A | accepted | source_checked |
+| Advectra: Asymmetric Latent Transport for Non-Stationary Physics | [2610.05098](https://arxiv.org/abs/2610.05098) | unknown | accepted | source_checked |
 | Fast and Differentiable Magnetohydrodynamic Surrogate for Solar Wind Using a Neural Operator | [2610.05657](https://arxiv.org/abs/2610.05657) | unknown | published | source_checked |
 | Transmission Factors for Lossy Compression of PDE Training Data: Measuring What Reaches a Trained Operator | [2610.06095](https://arxiv.org/abs/2610.06095) | B | preprint | source_checked |
 | Do Neural PDE Solvers Learn the Right Dynamics? | [2610.06952](https://arxiv.org/abs/2610.06952) | B, D | preprint | source_checked |
