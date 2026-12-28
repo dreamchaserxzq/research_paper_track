@@ -7,6 +7,8 @@ import re
 import shutil
 import subprocess
 import sys
+import time
+from urllib.error import HTTPError, URLError
 
 ROOT = Path.cwd()
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -89,8 +91,40 @@ def check_evidence(evidence):
 
 
 def collect():
-    daily.collect(STATE)
+    # The repository collector retries once with a 30 s read timeout. Retain its
+    # current page, pagination checks and completed directions on a slow feed.
+    original_fetch = daily.fetch_page
+    original_open = daily.urlopen
+    directions = {q: key for key, q in daily.read_queries().items()}
+
+    def fetch(query, offset):
+        try:
+            return original_fetch(query, offset)
+        except HTTPError as error:
+            if error.code not in {429, 500, 502, 503, 504}:
+                raise
+            header = error.headers.get("Retry-After", "20")
+            if not header.isdecimal() or int(header) > 120:
+                raise
+            delay = max(int(header), 20)
+        except (TimeoutError, URLError, ConnectionError):
+            delay = 12
+        print("PDE_RETRY", directions[query], "offset", offset, "delay", delay, flush=True)
+        time.sleep(delay)
+        try:
+            daily.urlopen = lambda request, timeout: original_open(request, timeout=max(75, timeout))
+            return original_fetch(query, offset)
+        finally:
+            daily.urlopen = original_open
+
+    daily.fetch_page = fetch
+    try:
+        daily.collect(STATE)
+    finally:
+        daily.fetch_page = original_fetch
     evidence = daily.read_json(STATE / "evidence.json")
+    for q in evidence["queries"]:
+        print("PDE_QUERY", q["direction"], q["status"], q["pages"], pt.dumps(q.get("error")))
     check_evidence(evidence)
     todo = [p for p in evidence["papers"].values() if "decision" not in p]
     with (STATE / "review.jsonl").open("w", encoding="utf-8") as out:
