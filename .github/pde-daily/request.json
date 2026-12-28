@@ -1,5 +1,6 @@
 {
-  "mode": "probe",
-  "span_days": 5,
+  "mode": "collect",
+  "day": "2026-12-28",
+  "span_days": 1,
   "attempt": 1
 }
