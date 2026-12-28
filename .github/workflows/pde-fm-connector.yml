@@ -1,0 +1,116 @@
+name: PDE-FM connector
+on:
+  push:
+    branches: [automation/pde-fm-daily]
+    paths: [.github/pde-daily/request.json]
+
+# ChatGPT is the only scheduler. Read the control commit and main separately.
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: pde-fm-daily-main
+  cancel-in-progress: false
+
+env:
+  PYTHONUTF8: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  prepare:
+    if: github.repository == 'dreamchaserxzq/research_paper_track' && github.ref == 'refs/heads/automation/pde-fm-daily'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      mode: ${{ steps.plan.outputs.mode }}
+      baseline: ${{ steps.plan.outputs.baseline }}
+      day: ${{ steps.plan.outputs.day }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: control
+          persist-credentials: false
+          sparse-checkout: .github/pde-daily
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: source
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.11"
+      - name: Check main, dates and request
+        id: plan
+        working-directory: source
+        run: |
+          python scripts/papertrack.py check
+          python ../control/.github/pde-daily/bridge.py plan
+      - name: Test the last published record and rebuild without writing to GitHub
+        if: steps.plan.outputs.mode == 'probe'
+        working-directory: source
+        run: |
+          python scripts/papertrack.py validate-run "metadata/runs/${{ steps.plan.outputs.latest }}.json"
+          python scripts/papertrack.py build
+          git diff --check
+          git diff --exit-code
+      - name: Collect arXiv using the repository queries
+        if: steps.plan.outputs.mode == 'collect'
+        working-directory: source
+        run: python ../control/.github/pde-daily/bridge.py collect
+      - name: Store evidence for review
+        if: always() && steps.plan.outputs.mode == 'collect'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: pde-fm-evidence
+          path: state/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Retrieve reviewed evidence
+        if: steps.plan.outputs.mode == 'preview' || steps.plan.outputs.mode == 'publish'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: pde-fm-evidence
+          path: reviewed
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.plan.outputs.evidence_run }}
+      - name: Verify coverage and scores, assemble and validate
+        if: steps.plan.outputs.mode == 'preview' || steps.plan.outputs.mode == 'publish'
+        working-directory: source
+        run: python ../control/.github/pde-daily/bridge.py assemble
+      - name: Store only the four validated publication inputs
+        if: steps.plan.outputs.mode == 'preview' || steps.plan.outputs.mode == 'publish'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: pde-fm-validated
+          path: output/
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    needs: prepare
+    if: needs.prepare.outputs.mode == 'publish'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: pde-fm-validated
+          path: ${{ runner.temp }}/validated
+      - name: Build, check, publish scoped files and verify remote main
+        env:
+          DAY: ${{ needs.prepare.outputs.day }}
+          BASELINE: ${{ needs.prepare.outputs.baseline }}
+        run: |
+          git config --local user.name "ArXiv Tracker Bot"
+          git config --local user.email "arxiv-tracker@automated.bot"
+          python scripts/daily_digest.py publish --day "$DAY" --baseline "$BASELINE" --artifacts "$RUNNER_TEMP/validated"
