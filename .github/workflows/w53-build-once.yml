@@ -1,0 +1,68 @@
+name: W53 one-time registry rebuild
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/w53-build-once.yml
+permissions:
+  contents: write
+concurrency:
+  group: w53-one-time-registry-rebuild
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    if: github.repository == 'dreamchaserxzq/research_paper_track'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test dependency
+        run: python -m pip install 'Markdown>=3.4,<4'
+      - name: Validate run and build
+        run: |
+          python scripts/papertrack.py validate-run metadata/runs/published-2026-W53.json
+          python scripts/papertrack.py build
+          python scripts/papertrack.py check
+      - name: Regression tests
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Scope and identity verification
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          allowed = ["metadata/papers.jsonl","metadata/paper_registry.jsonl","metadata/published_papers.jsonl","metadata/conflicts.jsonl","metadata/source_records.jsonl","seen_papers.txt","metadata/run_index.jsonl","docs/DIGEST_INDEX.md","docs/PAPER_CATALOG.md","docs/RESEARCH_COMPARISON.md","metadata/build_summary.json","metadata/prompt_manifest.json","docs/reports/DATA_QUALITY.md","README.md"]
+          changed = set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          untracked = subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).splitlines()
+          if changed-set(allowed) or untracked: raise SystemExit('Unexpected diff')
+          rows = [json.loads(l) for l in Path('metadata/published_papers.jsonl').read_text().splitlines() if l.strip()]
+          ids = ["2605.08436","2610.05098","2507.12814","2502.10888"]
+          for aid in ids:
+              hits = [r for r in rows if r['arxiv_id']==aid]
+              assert len(hits)==1 and hits[0]['verification']=='source_checked', (aid,hits)
+          assert Path('metadata/papers.jsonl').read_bytes()==Path('metadata/paper_registry.jsonl').read_bytes()
+          assert Path('README.md').read_text().count('- [AI-for-PDE-正式发表周报-2026-W53]')==1
+          print('Verified selected formal identities, scope and README')
+          PY
+          git diff --check
+      - name: Publish deterministic views
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git add -- metadata/papers.jsonl metadata/paper_registry.jsonl metadata/published_papers.jsonl metadata/conflicts.jsonl metadata/source_records.jsonl seen_papers.txt metadata/run_index.jsonl docs/DIGEST_INDEX.md docs/PAPER_CATALOG.md docs/RESEARCH_COMPARISON.md metadata/build_summary.json metadata/prompt_manifest.json docs/reports/DATA_QUALITY.md README.md
+          git diff --cached --check
+          git config user.name "PDE Papertrack Automation"
+          git config user.email "papertrack-actions@users.noreply.github.com"
+          git commit -m "Build W53 published registry views"
+          git push origin HEAD:refs/heads/main
+          git fetch origin main
+          git merge-base --is-ancestor HEAD FETCH_HEAD
+          git diff --exit-code HEAD FETCH_HEAD -- metadata/papers.jsonl metadata/paper_registry.jsonl metadata/published_papers.jsonl metadata/conflicts.jsonl metadata/source_records.jsonl seen_papers.txt metadata/run_index.jsonl docs/DIGEST_INDEX.md docs/PAPER_CATALOG.md docs/RESEARCH_COMPARISON.md metadata/build_summary.json metadata/prompt_manifest.json docs/reports/DATA_QUALITY.md README.md
+          echo "Verified W53 generated views on main at $(git rev-parse HEAD)"

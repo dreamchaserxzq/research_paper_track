@@ -1,0 +1,310 @@
+{
+  "run_id": "published-2026-W53",
+  "task_type": "published",
+  "started_at": "2026-12-28T01:38:11Z",
+  "completed_at": "2026-12-28T01:43:17.529Z",
+  "coverage_start": "2026-10-31T01:44:26.719Z",
+  "coverage_end": "2026-12-28T01:43:17.529Z",
+  "previous_successful_coverage_end": "2026-11-02T01:44:26.719Z",
+  "status": "degraded",
+  "queries": [
+    {
+      "query": "neural operator PDE December 2026；ANNO / DNO / PILNO 检索",
+      "source": "WebSearch / arXiv / KAIST",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2612.34523",
+        "2612.06754",
+        "2602.12706"
+      ]
+    },
+    {
+      "query": "NeurIPS Downloads 2026：精确题名 Advectra、MEEC、Tokeniser、LegONet、UniFluids、Autoregression-Free、MeshTok；匹配 arXiv 作者及摘要",
+      "source": "NeurIPS / arXiv",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2605.08436",
+        "2610.05098",
+        "2603.05598",
+        "2603.07882",
+        "2603.22309",
+        "2605.25413",
+        "2606.04366"
+      ]
+    },
+    {
+      "query": "OpenReview LegONet / UniFluids / MeshTok；NeurIPS 2026 proceedings PDE",
+      "source": "OpenReview / WebSearch",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2603.07882",
+        "2603.22309",
+        "2606.04366"
+      ]
+    },
+    {
+      "query": "JCP 115291、115631、115675 出版商 DOI 直达",
+      "source": "Elsevier",
+      "status": "failed",
+      "error": "DOI 页面不可访问，不能新增正式断言。",
+      "candidate_ids": [
+        "2602.12706",
+        "2508.06981",
+        "2512.17203"
+      ]
+    },
+    {
+      "query": "npj AI / Scientific Reports neural operator PDE December 2026；EUV、coupled thermo-fluid fields",
+      "source": "Springer Nature",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2607.25330",
+        "10.1038/s44387-026-00172-5"
+      ]
+    },
+    {
+      "query": "coupled thermo-fluid fields 单篇官方页直达",
+      "source": "Springer Nature",
+      "status": "failed",
+      "error": "直接页面不可访问，保留 pending。",
+      "candidate_ids": [
+        "10.1038/s44387-026-00172-5"
+      ]
+    },
+    {
+      "query": "SIAM December 2026；Tensor Parametric Hamiltonian Operator Inference、RONOM、PODNO 单篇和 Published online，arXiv 标识核对",
+      "source": "SIAM / arXiv",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "2502.10888",
+        "2507.12814",
+        "2504.18513"
+      ]
+    },
+    {
+      "query": "ICML PMLR Origo 精确题名、作者与 arXiv/DOI 检索；JMLR/NeurIPS proceedings 查询",
+      "source": "PMLR / WebSearch",
+      "status": "success",
+      "error": null,
+      "candidate_ids": []
+    },
+    {
+      "query": "Springer neural operator PDE December 2026：GON Banach fixed point iterations；Cambridge JFM、IOP MHD、AIP、JMLR 关键词筛查",
+      "source": "Springer / Cambridge / IOP / AIP / JMLR",
+      "status": "success",
+      "error": null,
+      "candidate_ids": [
+        "10.1007/s44439-026-00009-8",
+        "2610.05657"
+      ]
+    },
+    {
+      "query": "GON Banach fixed point iterations 出版商、DOI 原文直达",
+      "source": "Springer",
+      "status": "failed",
+      "error": "官网搜索结果含全文、出版日与 DOI，但原文直达失败；按直接查证规范保留 pending。",
+      "candidate_ids": [
+        "10.1007/s44439-026-00009-8"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "arxiv_id": "2605.08436",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "selected",
+      "reason": "accepted；core；published-v2 9/10；历史正式状态补录，非 arXiv 新提交窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2610.05098",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "selected",
+      "reason": "accepted；core；published-v2 9/10；历史正式状态补录，非 arXiv 新提交窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2507.12814",
+      "doi": "10.1137/25m1777700",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "selected",
+      "reason": "published；core；published-v2 8/10；历史正式状态补录，非 arXiv 新提交窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2502.10888",
+      "doi": "10.1137/25m1756491",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "selected",
+      "reason": "published；extended；published-v2 5/10；历史正式状态补录，非 arXiv 新提交窗口。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.05598",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "Tokeniser Pretraining：官方 NeurIPS Downloads 精确题名未命中；不推断拒稿。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.07882",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "LegONet：官方 NeurIPS Downloads 未命中；OpenReview 搜索结果为不相关旧视觉论文。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2603.22309",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "UniFluids：官方名单未命中，未确认正式决定。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2605.25413",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "Autoregression-Free Neural Operators：官方名单未命中，保留预印本。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2606.04366",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "MeshTok：官方名单未命中，OpenReview 搜索未获决定。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2508.06981",
+      "doi": "10.1016/j.jcp.2026.115631",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "Conditional Neural Whitney Forms：DOI 直达失败；不把未来卷期或索引日期作为已发表日期。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2512.17203",
+      "doi": "10.1016/j.jcp.2026.115675",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "DM-KRR：DOI 直达失败，身份和在线出版日期仍待核实。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1038/s44387-026-00172-5",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "Label-free finite-volume-residual training of attention graph neural networks for coupled thermo-fluid fields：出版商索引显示 2026-12-04 在线出版；单篇直接打开失败，全文与泛化范围待复核。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": null,
+      "doi": "10.1007/s44439-026-00009-8",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "pending",
+      "reason": "Neural general operator networks via Banach fixed point iterations：Springer 官方搜索全文显示 2026-12-22 online/version of record，作者 M. Feischl、Ch. Schwab、F. Zehetgruber；直接打开原文和 DOI 均失败。按严格直接查证要求暂缓入库。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2612.34523",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "excluded",
+      "reason": "ANNO：本周 arXiv 新预印本；未有正式来源证据，不作为正式周报入选。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2612.06754",
+      "doi": null,
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "excluded",
+      "reason": "Decoupled Neural Operator：检索命中 arXiv，未有正式来源证据。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2504.18513",
+      "doi": "10.1137/25m1751372",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "excluded",
+      "reason": "PODNO：已在正式视图，SIAM 官方出版日期 2026-05-11；本次不重复写入。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2602.12706",
+      "doi": "10.1016/j.jcp.2026.115291",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "excluded",
+      "reason": "PILNO：已在正式视图；机构元数据吻合，DOI 直达失败；不重复。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2607.25330",
+      "doi": "10.1038/s41598-026-82594-4",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "excluded",
+      "reason": "EUV PINO：已在正式视图，Springer Nature 搜索结果重现 2026-12-18，非新增。",
+      "discovery_type": "backfill"
+    },
+    {
+      "arxiv_id": "2610.05657",
+      "doi": "10.3847/2041-8213/aec447",
+      "submitted_at": null,
+      "updated_at": null,
+      "discovered_at": "2026-12-28T01:43:17.529Z",
+      "decision": "excluded",
+      "reason": "SNOW：已在正式视图，IOP 搜索结果重现 2026-12-11，非新增。",
+      "discovery_type": "backfill"
+    }
+  ],
+  "digest_path": "digests/published/AI-for-PDE-正式发表周报-2026-W53.md",
+  "notes": "20 个逐题审查候选（19 个稳定 ID + Origo），非搜索引擎返回条数。4 入选（3 core、1 extended，2 accepted、2 published，4 新身份、0 已登记预印本状态升级），6 排除，10 pending（9 有 ID、Origo 无 ID）。正式状态明确 8：4 入选、PODNO/EUV/SNOW 已入库且本次复核官方来源、Origo 正式 proceedings；其中 Origo 与 pending 重叠。PILNO 仅核对已有身份，直达失败不计新确认。选择性补查，未完成全部期刊/会议覆盖；不推进成功检查点。"
+}
