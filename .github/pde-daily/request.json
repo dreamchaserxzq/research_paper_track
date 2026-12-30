@@ -1,6 +1,2012 @@
 {
-  "mode": "collect",
+  "mode": "publish",
   "day": "2026-12-30",
-  "span_days": 5,
-  "attempt": "2026-12-30T00:57:48Z"
+  "evidence_run": 52650372289,
+  "attempt": "2026-12-30T01:10:43Z",
+  "scores": {
+    "2110.02926": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "梯度流 PDE 用于刻画 ResNet 训练，与学习求解物理场关联较弱。适用性受激活齐次及过参数条件限制。收敛稳定性和宽深度约束是理论增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2310.14168": {
+      "direction": "D/B",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "反向与随机前向微分比较直接涉及物理训练开销，主要收益限于长链少参数。随机方向方差与内存统计配合实测形成清晰权衡。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2404.16320": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "算子依赖谱和通量的均匀化结果对多尺度表征有借鉴。多种随机 PDE 但无学习验证。非 Fourier 频带乘积估计和极限控制是理论贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2412.00568": {
+      "direction": "B",
+      "score_relevance": 4,
+      "score_generality": 3,
+      "score_innovation": 3,
+      "reason": "基准直接服务多物理训练与统一评测。15 TB、16 个数据集跨多个物理家族。统一数据接口和覆盖此前少见物理类型的基准属重要产出。",
+      "representation": "异构时空仿真场，统一加载接口",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "多数据集基准与示例机器学习基线",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "流体动力学",
+        "声散射",
+        "磁流体动力学"
+      ],
+      "generalization_axes": [
+        "不同物理家族",
+        "异构数值模拟数据"
+      ],
+      "contribution_summary": "The Well 汇集 16 个时空物理仿真数据集和约 15 TB 数据，提供统一训练与评测接口。",
+      "method_summary": "整合流体、声散射及磁流体等多物理模拟，以 PyTorch 接口和示例基线展示异构数据。此条按已有里程碑的历史补录处理。",
+      "research_relation": "可作多物理预训练和专家组合评测的基准来源，拆分方程、工况和守恒指标时需要查对应子集。",
+      "limitations": "摘要未列出各子集的解算误差及统一对照预算。本次摘要未核对各版本新增内容和具体许可。",
+      "research_utility": [
+        "data_evaluation"
+      ]
+    },
+    "2504.14756": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "Euler 非弹性波相互作用为正向守恒律测试提供解析例。范围受双曲结构和化约条件限制。准可直化 Lie 模块给出非两两独立的波组合构造。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "Euler 系统"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2505.08473": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "从被动边界恢复介质和源项与前向任务关联间接。覆盖双曲、抛物和 Schrödinger 方程。以额外数据维数作条件统一辨识理论。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2505.11938": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "参数化解码器的低维时变近似直接服务 PDE 演化。多个中等维度例子显示采样方法可复用。动态采样有稳定性保证和投影误差框架。",
+      "representation": "有限子空间中的参数化非线性解码器",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "多个中等空间维数例子，比较采样、稳定性和精度",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "contribution_summary": "对随时间演化的 PDE 低维解码器建立投影近似与动态采样方案。",
+      "method_summary": "将参数演变限制在与 PDE 演化有关的有限子空间，动态选择投影采样。作者给出稳定性说明并用数值例检查。",
+      "research_relation": "可对照预算态随时间变化时的采点稳定性，区分解码误差和投影误差。",
+      "limitations": "摘要报告中等维数据，未说明大规模流场、固定采样预算或跨方程预训练。",
+      "research_utility": [
+        "transferable_method"
+      ]
+    },
+    "2506.05905": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "从梯度流 PDE 导出粒子算法可供表示学习借鉴。广泛抽样实验仍服务概率分布抽样。将 Wasserstein–Fisher–Rao 流离散化为重要性抽样及 SMC 是增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2506.12477": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "非线性椭圆解的边界估计可为数值验收供背景，无学习算子。覆盖多类边界退化和低阶项。用一维不等式推导边界 Harnack 与衰减界是贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2506.21751": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "ODE/PDE 边界约束的误差界可提供数值参考，工作不学习算子。方法覆盖多种约束，复杂度依赖特定投影假设。用罚投影嵌入求解器并分析误差。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2507.05774": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "非光滑非线性条件下的误差估计可为求解验收提供参考。应用横跨两类 PDE，核心仍是有限元。用度量正则性放松可微性约束是理论改进。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "黏性 Hamilton–Jacobi 方程",
+        "二阶均值场博弈系统"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2510.06637": {
+      "direction": "C/D",
+      "score_relevance": 3,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "为预训练动力学适配稀疏实测提供方法。两个混沌 PDE、ERA5 和 GenCast 支撑跨场景考察。用 KL 正则控制器摊销每次预测的同化优化是主要贡献。",
+      "representation": null,
+      "conditioning": "空间稀疏观测与已有模型动态预测",
+      "pretraining": "冻结预训练自回归扩散模型，在短滚动上学习控制器",
+      "evaluation": "两个混沌 PDE 基准、紧凑 ERA5 及冻结 GenCast 的 12–48 小时预报",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "稀疏观测条件",
+        "长时预报",
+        "不同预训练主干的适配"
+      ],
+      "contribution_summary": "CADA 在冻结的自回归扩散模型上训练轻量控制器，使稀疏观测参与逐步去噪。",
+      "method_summary": "在短时滚动上训练 KL 正则随机控制目标，推理时逐个去噪步调节预测。作者报告在混沌 PDE 和天气评测中的长期误差改善。",
+      "research_relation": "可参考其冻结主干后控制输入的对照，评估物理状态预测对稀疏条件的敏感性。",
+      "limitations": "核心任务含数据同化。控制器仍增加去噪步骤，摘要未给无观测的纯前向收益和跨方程零样本结果。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2602.02523": {
+      "direction": "B",
+      "score_relevance": 1,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "算术表格外推基准与 PDE 仅有评测方法关联。114 个确定性程序覆盖多种关系。程序真值揭示高回归拟合与计算外推失败并存。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2602.06241": {
+      "direction": "D/C",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "激光加工代理直接涉及热流体、相变和自由表面。覆盖导热到钥孔工况并检验分辨率迁移。移动参考系、时间平均与焓表征让映射适于学习。",
+      "representation": "激光随动坐标下的三维格点，归一化焓及熔池边界",
+      "conditioning": "工艺参数与输入网格",
+      "pretraining": null,
+      "evaluation": "比较 FNO、坐标网络、U-Net 和 DeepONet 的温度误差、分割 IoU 及开销",
+      "training_pdes": [
+        "激光加工热流体与相变仿真"
+      ],
+      "evaluation_pdes": [
+        "激光加工热流体与相变仿真"
+      ],
+      "generalization_axes": [
+        "导热与稳定钥孔工况",
+        "粗训练网格到细查询网格"
+      ],
+      "contribution_summary": "LP-FNO 在移动激光参考系近似预测三维平均温度和熔池界面，并报告不同物理工况的分辨率泛化差异。",
+      "method_summary": "用多物理仿真数据把过程参数映射到归一化焓相关场。作者报告约 2.5% 的平均温度相对误差和大于 0.9 的熔池 IoU。",
+      "research_relation": "可作为相变专家的稳态代理和极端工况数据质量案例，检验粗网格真值能否支持细节迁移。",
+      "limitations": "时间平均减少了钥孔瞬态信息。作者发现导热工况可分辨率上采样，粗网格未解析的钥孔动力学仍有偏差。",
+      "research_utility": [
+        "transferable_method",
+        "diagnostic"
+      ]
+    },
+    "2602.20254": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "守恒双曲流体模型可作为未来专家测试的方程背景。条件跨状态方程但无数据驱动实验。将电荷输运修正纳入双曲及因果性分析是贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "带电荷流的黏性相对论流体方程"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2602.22630": {
+      "direction": "D/C",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "由驱动条件生成权重可供算子条件化参考。四例都为非自治状态观测的 ODE。学习由外源驱动参数化的 KKL 浸入映射是主要贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2603.11045": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "热扩散硬约束与离散通量对前向模块相关，但目标是反演材料场。证据聚焦三维热传导。隐式离散求解和伴随梯度使约束可执行。",
+      "representation": "连续坐标神经场表示未知热扩散率",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "三维热传导"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2604.20469": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "短波外场引起的交叉扩散稳定性变化对物理建模有背景价值。论文是给定生态方程的渐近分析。对间接趋性和多尺度外场给出理论展开。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2605.00310": {
+      "direction": "B",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "遥感超分有算子评测交集，服务的是遥感下游。跨平台和多项任务支持指标诊断。空间共址数据和以任务收益评价分辨率提升是贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2605.08832": {
+      "direction": "A/C",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "自监督流场先验和边界上下文条件化直接对应基座复用。跨边界和数据集偏移有证据，场景限于颅内血流。三维局部 token 化与推理时边界钳制有架构新意。",
+      "representation": "三维非规则速度场的空间邻域潜 token",
+      "conditioning": "推理时约束入口、出口或已知未变流场区域",
+      "pretraining": "自监督潜流匹配与掩码自编码器",
+      "evaluation": "稳态血流仿真，比较边界条件变化、数据分布偏移和局部几何编辑",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "边界条件偏移",
+        "数据集偏移",
+        "局部几何变化"
+      ],
+      "contribution_summary": "把稳态 CFD 重构为已知区域受约束的流场补全，把边界信息延后到推理时输入。",
+      "method_summary": "将大规模三维非规则速度场用邻域 token 压缩，训练潜流匹配与掩码自编码器。在入口、出口或不变区域给定局部真值。",
+      "research_relation": "可作为隐变量点云编码及条件迁移的对照，检查用局部边界或旧轨迹提示时的开放域补全能力。",
+      "limitations": "实验限于颅内动脉瘤血流。局部补全可能依赖不变区域的先验，摘要未报告 PDE 残差、守恒或跨方程动态推进。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2605.14269": {
+      "direction": "D",
+      "score_relevance": 0,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "仿真器用于评价人体生成视频，无前向 PDE 学习任务。指标覆盖两种视频架构。以三维姿态、接触与动态可行性构造连续奖励是创新。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2605.15650": {
+      "direction": "B",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "体育生物力学基准与前向 PDE 学习关系弱。两项任务都属于肌骨控制。标准任务、可复现仿真与跨方法比较构成数据贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2605.23762": {
+      "direction": "D",
+      "score_relevance": 0,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "任务是视频驱动的人形模仿及重定向，与 PDE 算子没有直接交集。三个机器人支持机械形态迁移。直接跟踪人体任务空间关键点是方法变化。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2606.06135": {
+      "direction": "D/B",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "传统湍流求解实现可供复杂形状数据生成。覆盖多种 Reynolds 数和工程几何，未比较学习代理。将壁面函数和 RANS 结合到沉浸边界实现是增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "RANS 湍流方程"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2606.17766": {
+      "direction": "D/C",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "动态边界的神经算子与几何条件化相关，实际输出为控制核。证据为抛物方程和周期运动边界。将时间嵌入紧集以延伸稳定性保证有创新。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "移动域抛物方程"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2606.30117": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "用 PINN 从热力学数据反演势能，正向 PDE 研究关联间接。证据限全息反演及刚性工况。处理跨能级与弱可观测区域的扩展是方法变化。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2607.03311": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "DeepONet 型映射用于格点理论谱反演，对前向问题关联间接。用一类物理算例加多种噪声先验。集成估计模型逼近的不确定性有参考价值。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2607.05981": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "随机强迫长期混合有助于理解滚动统计，但论文无学习求解。PDE 应用聚焦大气原始方程。扩展噪声条件并在历史状态上证明混合是理论贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2607.07418": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "PINN 与谱精化相结合对混合求解有参考。摘要实际展示耦合 ODE 和特定引力模型。神经解后接伪谱残差核验是方法增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2609.27975": {
+      "direction": "B/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "开放 CFD/SciML 实验体系服务数据和复现。覆盖压缩、不可压及稀薄流，实际论文重在可重放示例。统一数据生成、建模和划分纪律是主要产出。",
+      "representation": "网格、点云、POD 及算子训练案例",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "不可压、可压与稀薄流案例，独立留出测试并记录实际执行产物",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "不可压流动",
+        "可压流动",
+        "稀薄气体流动",
+        "Carreau 槽流"
+      ],
+      "generalization_axes": [
+        "几何变化",
+        "稀疏测量",
+        "不同物理流动区间"
+      ],
+      "contribution_summary": "FlowMLLab 提供从流体数值数据到神经算子、降阶与 UQ 的可复现实验体系及执行记录。",
+      "method_summary": "用 51 个笔记本组织求解、分子采样与 FNO、DeepONet 和点云几何候选，并报告留出测试及 Carreau 流体示例。",
+      "research_relation": "可用于寻找极端工况的数据生成样例和规范化对照，区分教学算例与可用于正式训练的数据集。",
+      "limitations": "该体系以复现实验及课程为主。摘要未给各案例的高保真数据规模、分辨率和训练许可。黏性闭合示例的三个留出压力梯度在训练支持范围内。",
+      "research_utility": [
+        "data_evaluation",
+        "transferable_method"
+      ]
+    },
+    "2609.32254": {
+      "direction": "B/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "直接分析周期解的算子学习误差下限。覆盖 ODE 和 PDE 案例，结论聚焦周期族。将相位失配和周期外推统一为频差累积，并给出可检验表示。",
+      "representation": "相位对齐的归一化波形与独立周期变量",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "比较域内未对齐、对齐固定窗与未见周期下的预测误差",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "训练范围外周期",
+        "物理时间窗口",
+        "相位对齐"
+      ],
+      "contribution_summary": "频率随工况改变时，固定物理时间窗口可能把规则周期轨道变成难拟合目标。先分开学习周期及归一化波形可减弱该障碍。",
+      "method_summary": "对比相位对齐及直接固定窗表示，给出总体均方误差或单样本下界，并用 ODE 及 PDE 例检查周期–波形解耦。",
+      "research_relation": "可为连续时间查询设计分层指标，区分波形模型误差和周期预测误差在长查询时间的累积。",
+      "limitations": "表示依赖可定义的稳定周期；显式正则性结论在 ODE 假设下建立。未涉及明显非周期轨迹或转捩。",
+      "research_utility": [
+        "diagnostic",
+        "transferable_method"
+      ]
+    },
+    "2609.36257": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "非线性 PDE 服务期权交易影响建模，与 AI PDE 求解无直接关联。实例集中在一种金融机制。隐式终端条件和精确复制的数学描述有创新。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2610.19821": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "用未收敛轨迹更新降阶基可辅助昂贵求解，主用途是局部 PDE 约束优化。多应用有数值结果但还需每个设计重建。利用求解迭代中间态是主要变动。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2610.26337": {
+      "direction": "C/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "针对复杂车辆几何的神经算子高频误差。三套数据和五项任务验证，物理范围限于车辆空气动力学。局部几何矩加跨层记忆是明确机制。",
+      "representation": "几何矩、跨层状态与 Physics-Attention",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "三套汽车数据，五项压力或速度任务，相对 L2、高频谱误差与空间增量",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "不同车辆几何与流场数据",
+        "不同空间频带"
+      ],
+      "contribution_summary": "CIS-Transolver 在物理注意力中持续注入细尺度空间变化，以改善车身和周围流场预测。",
+      "method_summary": "零至二阶几何矩表示局部增量和相关性，把跨层状态馈入注意力的值分支。作者在五项任务报告相对 L2 与高频谱误差均降低。",
+      "research_relation": "可作为近壁和高频细节的表示对照，同时检查点云局部增量是否在共享主干中被保留。",
+      "limitations": "结果来自三套汽车空气动力学数据，摘要未给跨方程、非稳态工况或同算力条件的全部细节。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2610.38087": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "高维 PDE 的低秩谱逼近与算子表示相关。跨五类方程的逐问题证据无法说明预训练迁移。压缩系数中的去混叠和逐级低秩修正为算法增量。",
+      "representation": "CP 低秩谱系数张量",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2610.40349": {
+      "direction": "D",
+      "score_relevance": 0,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "摘要聚焦接触丰富的机器人示教迁移，与前向 PDE 无直接关联。四项操控任务验证跨手形价值。触觉接触斑重定向与采集硬件是主要创新。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.03713": {
+      "direction": "B/D",
+      "score_relevance": 3,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "方程辨识基准与跨条件物理预测的考察相关。80 个系统覆盖多种方程但 PDE 只占一部分。用干预和未见运行判定结构正确性区别于拟合残差。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "80 个系统、20 种领域，预算下预测外推、干预和长运行",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "训练范围外条件",
+        "干预",
+        "时间跨度"
+      ],
+      "contribution_summary": "Unsatz 在未知状态变量和模型结构时评估科学发现，把最终结构交给留出干预、长运行和范围外条件检验。",
+      "method_summary": "在限定实验预算下拟合候选程序。用提供正确结构后的对照辨别失败源自采数还是找结构。",
+      "research_relation": "可借鉴其留出干预协议检验前向专家组合是否预测了正确机制，尤其适合排查仅靠拟合分数的假改进。",
+      "limitations": "核心是逆向结构发现，摘要未给 PDE 子集的单独规模或质量分布，成功率不能外推到前向求解。",
+      "research_utility": [
+        "data_evaluation",
+        "diagnostic"
+      ]
+    },
+    "2611.16650": {
+      "direction": "D/C",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 3,
+      "reason": "直接学习多重散射场及其对输入变化的响应，应用主要是反演。证据为光学厚云。用算子自身访问的状态修正导数训练分布是明确方法创新。",
+      "representation": null,
+      "conditioning": "消光或介质状态",
+      "pretraining": null,
+      "evaluation": "留出光学厚云，按耗时比较重光照与导数对齐",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "在代理驱动的离分布状态上微调"
+      ],
+      "contribution_summary": "以神经算子代理多重散射场，同时显式计算透射及单散射，并检查代理对介质变化的导数。",
+      "method_summary": "将神经算子驱动的优化轨迹状态加入训练，以蒙特卡洛散射场监督微调。作者报告访问状态的导数对齐改善。",
+      "research_relation": "适合对比前向响应专家的场误差与局部灵敏度，尤其在耦合模块将状态带出训练分布时。",
+      "limitations": "主要实验是体渲染反演。导数改进与训练状态采样有关，摘要未评估前向多方程迁移或通用节省。",
+      "research_utility": [
+        "diagnostic",
+        "transferable_method"
+      ]
+    },
+    "2611.21522": {
+      "direction": "D",
+      "score_relevance": 0,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "Cayley 子流形化约是微分几何问题，与神经 PDE 求解无直接关联。方程限于指定对称族。局部 PDE 表示和近守恒形式为理论贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.21591": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "工作是引力扰动方程的变量分离，与 AI 求解只有谱结构类比。适用特定黑洞几何与对称性条件。构造共享角向态及径向振幅有理论新意。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.22183": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "蒙特卡洛 PDE 用于并行编译案例，与学习求解方法关联间接。多应用和硬件比较支持实现可迁移性。按运行时分歧重排并行阶段的调度模型有价值。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.22285": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "随机系数反向 PDE 的先验界与求解验证有间接关联。结果要求超抛物结构，无学习评测。分频条件能量范数处理耦合是理论贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.22286": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "可学习的状态约束值函数借鉴 PDE 近似，但主要用于控制域估计。三个仿真条件范围有限。分解解析和学习值并核验内域是方法增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.22604": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "PDE 在定价工作中提供数值矩和参照，与学习求解关联有限。验证局限于特定定价对象。条件矩的 Gamma 近似是贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.22979": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "高维 HJB 的残差驱动基函数与训练点选择和学习求解有关。验证扩至 35 维，范围集中于多项式逼近。无伴随的一阶残差降幅指标是主要创新。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "Hamilton–Jacobi–Bellman 方程"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.23374": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "多物理有限元作为探测器设计计算工具，与 AI 求解关联较弱。评估服务特定装置。成本约束下的探测器拓扑比较和仿真软件是主要产出。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.23592": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "传统无网格流固耦合可提供代理训练参考。验证涉及流体和颗粒的多类交互。水平集统一接触检测及流固边界处理是增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.23884": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "非平衡相变中的长寿命过渡态与降阶动力学间接相关。限于软壁模型。将高维 PDE 投影到边界慢流形并解释临界端点平坦化。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.24028": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "随机 PDE 描述交易市场的微观机制，非物理仿真学习。实证限于指定订单数据。由异步更新推导连续模型及粗糙波动是理论产出。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.24325": {
+      "direction": "D/B",
+      "score_relevance": 3,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "结构约束的神经函数逼近对正向求解表示有明确迁移价值。凸、半凸及拟凸多类假设均有理论，PDE 实验范围未详。给出梯度范数极小极大率和全局形状有效网络。",
+      "representation": "最大仿射凸网络、二次提升与拟凸结构网络",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "PDE 近似任务上比较全局结构有效性及逼近误差",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "不同函数形状结构",
+        "不同误差范数"
+      ],
+      "contribution_summary": "给出一组能在结构上维持凸性、半凸性及拟凸性的近似网络，并建立不同范数下的逼近保证。",
+      "method_summary": "利用最大仿射表示、二次提升和单调复合分别编码结构，另以仿射投影有限探测处理拟凸类。作者用 PDE 近似任务比较匹配参数的 MLP 和罚函数。",
+      "research_relation": "在物理确有可恢复凸结构时，可用于对照硬表示约束、罚函数和无约束表达。",
+      "limitations": "保证依赖目标函数的各自结构假设，摘要未覆盖一般非凸解场或耦合动力学的时间推广。",
+      "research_utility": [
+        "transferable_method",
+        "diagnostic"
+      ]
+    },
+    "2611.24827": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "FNO 用于高光谱丰度反演，和 PDE 求解的关联较弱。数据合成问题可类比，证据限于光谱。条件生成与反演解耦及其坍塌分析值得留意。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.25130": {
+      "direction": "D/C",
+      "score_relevance": 4,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "直接评估学习波动代理的时间域外误差。场景仅固定层状介质，且持续提供真值应力。带积分器的 DeepONet 和 FNO 空间残差共同训练是增量。",
+      "representation": "速度场上的时间积分算子与谱残差修正",
+      "conditioning": "参考应力、初期参考速度和外部激励",
+      "pretraining": null,
+      "evaluation": "四种土柱案例，最长超训练窗两倍，峰值参考速度归一化误差",
+      "training_pdes": [
+        "层状弹性介质中的 SH 波"
+      ],
+      "evaluation_pdes": [
+        "层状弹性介质中的 SH 波"
+      ],
+      "generalization_axes": [
+        "训练外时间",
+        "层厚与剪切波速度",
+        "激励频率"
+      ],
+      "contribution_summary": "在持续给定参考应力和激励的条件下，用神经预测–校正器将剪切波速度预测延伸到训练时间之外。",
+      "method_summary": "DeepONet 嵌入四阶 Runge–Kutta 步进，再由 FNO 学习空间场残差。作者比较四种层状土柱案例的全窗与外推峰值归一化 RMSE。",
+      "research_relation": "可作为比较积分器和神经空间修正的波动基线；验证时应将有参考应力与联合推进速度–应力的难度分别计量。",
+      "limitations": "持续输入参考应力，两步参考速度用作初始化。作者未验证自主续推的速度–应力闭环，四个案例均为水平剪切波。",
+      "research_utility": [
+        "transferable_method",
+        "diagnostic"
+      ]
+    },
+    "2611.25147": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "点云椭圆 Galerkin 和低维谱量关联正向求解。速度结论取决于访问和态制备假设。量子谱滤波共享状态用于多种观测量是算法贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.25341": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "PDE 约束用于量子优化示例，与学习正向算子关联有限。验证为单一扩散设计。校准摩擦以恢复目标平移不变性是理论增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.25356": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "由带噪轨迹估计 Hamiltonian 可作为神经 HJ 求解输入。评测只含两个受控系统。在线性参数及先验下用概率下界维持可达分析的保守性是主要贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "Hamilton–Jacobi 可达性方程"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.25515": {
+      "direction": "D/B",
+      "score_relevance": 4,
+      "score_generality": 3,
+      "score_innovation": 2,
+      "reason": "直接解释物理损失小却解误差大的现象。多种 PDE 和参数或时间尺度支持跨问题诊断。给出弱受控误差分量的构造及积分修正稳定性界。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "各 PDE 上比较参数及终止时刻变化，有无不同积分约束的误差和损失",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "PDE 参数变化",
+        "时间区间长度",
+        "约束所观测的误差分量"
+      ],
+      "contribution_summary": "用有无积分约束时的稳定性估计解释何时额外约束可实质降低 PINN 解误差。",
+      "method_summary": "构造标准残差弱控制的近似解分量，再检查积分观测是否能统一控制它。数值试验比较能检测与漏检该分量的约束。",
+      "research_relation": "可为学习求解器选守恒或全局损失提供诊断。约束应在已知易漂移模态上可观测，以便解释收益。",
+      "limitations": "稳定性结论依赖具体 PDE、参数和约束。摘要未枚举方程、实际训练预算或离散时的全部条件。",
+      "research_utility": [
+        "diagnostic",
+        "transferable_method"
+      ]
+    },
+    "2611.25607": {
+      "direction": "A/D",
+      "score_relevance": 4,
+      "score_generality": 3,
+      "score_innovation": 3,
+      "reason": "直接检验只学输运能否复用于未见输运–反应耦合。三个基准跨刚性动力学和应用场景。共享输运块与潜空间隐式式修正组成可验证的组合机制。",
+      "representation": "各输运变量共享的潜状态与传输模块",
+      "conditioning": null,
+      "pretraining": "仅用无反应对流–扩散数据训练共享输运块",
+      "evaluation": "三类耦合问题，比较 100 步滚动、固定点消融及步长灵敏度",
+      "training_pdes": [
+        "无反应对流–扩散"
+      ],
+      "evaluation_pdes": [
+        "二维对流–扩散–反应",
+        "Robertson 反应逆流火焰",
+        "氢气平面射流火焰"
+      ],
+      "generalization_axes": [
+        "从无反应训练到耦合反应",
+        "跨反应系统",
+        "时间步长变化"
+      ],
+      "contribution_summary": "PSTO 在无反应数据上学习共享输运算子，推理时与反应动力学联用，可在不重训的情况下求解完整对流–扩散–反应系统。",
+      "method_summary": "跨输运变量共享模块并以松弛不动点反复修正潜状态。作者报告三个任务上 100 步后平均相对 L2 误差较所比最佳神经基线至少降低一半。",
+      "research_relation": "可直接比较独立输运专家在已知反应闭合下的组合增益，并对比统一模块和逐变量训练。",
+      "limitations": "摘要未给不动点迭代的固定上限、单步实际算力和跨几何验证。长滚动结果尚不能推及固定单宏步预算。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2611.25707": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "经典迭代器与小学习模块的组合有求解相关性，PDE 示例为电导率反演。多个 NCG 算法和大批通用题支持优化层通用性。两处受确定性保障的在线参数修正是增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.25756": {
+      "direction": "C/D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "以稀疏带噪样本训练 FNO 对算子数据有借鉴，通信任务不是 PDE 仿真。分辨率和在线漂移表现有一定迁移价值。导频划分配合 SURE 校正噪声偏差。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.26551": {
+      "direction": "B/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "图原生全场电生理数据直接服务不规则域算子评测。20 个解剖结构及瘢痕和起搏变化提供条件广度。可追溯数据管道配合传播和恢复机制对照。",
+      "representation": "体积网格转图，跨膜电位与时序激活目标",
+      "conditioning": "解剖、组织材料、瘢痕和起搏刺激",
+      "pretraining": null,
+      "evaluation": "20 个解剖、732 次仿真，比较局部图、全局算子、多尺度图与生理知情模型",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "解剖形状",
+        "组织与瘢痕",
+        "起搏条件"
+      ],
+      "contribution_summary": "GraphEP 将心脏电生理仿真变成带生成来源的图原生跨膜电位轨迹，并给出结构化基线。",
+      "method_summary": "732 次左心室仿真保留网格连通、组织、材料、刺激及激活标签。比较局部、全局、多尺度图结构及显式传播和恢复建模。",
+      "research_relation": "可参考其不规则几何上的材料、刺激和状态字段组织方式，并评价局部和全局通信的作用。",
+      "limitations": "样本限于左心室电生理仿真，摘要未给出跨器官或真实密集观测上的检验。",
+      "research_utility": [
+        "data_evaluation",
+        "core_model"
+      ]
+    },
+    "2611.26582": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "关注变量系数椭圆算子，与 PDE 数值相关但没有学习模块。证据集中在线性 Poisson–Boltzmann。将经典输入输出纳入离散算子实现是方法增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.26595": {
+      "direction": "D",
+      "score_relevance": 0,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "使用仿真代理约束视频生成，目标不涉及 PDE 解场。实验覆盖不同视频任务。按对象调节代理粒度及生成路径是流程创新。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.27272": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "并行轨迹代理与残差校正有局部参考价值，主问题是 ODE 最优控制。摘要含多不确定场景但仅验证单一应用。一次 Newton 轨迹校正提供相对残差的误差界。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.27347": {
+      "direction": "D/B",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "用留出残差为无网格求解器选表示和权重。多类非线性 PDE 与多种试探解支持跨求解器应用。有限超梯度误差分解连接选择精度和解误差。",
+      "representation": "多类无网格试探函数，含 Kansa、随机特征和 PINN",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "多类非线性 PDE 包含高维例，比较验证残差、计算效率和解误差",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "无网格求解器类型",
+        "采样和设计参数"
+      ],
+      "contribution_summary": "在共点训练之外用独立验证点调整试探表示、正则和残差权重，并给出误差估计。",
+      "method_summary": "下层有限阻尼 Gauss–Newton，伴随用同类矩阵初始化和预条件；误差分解区分下层截断、阻尼、伴随残差和采样。",
+      "research_relation": "可作为对照用于定量选择物理采样及训练设计，避免在同一组采样点上兼做训练和验收。",
+      "limitations": "误差界依赖局部分析与残差稳定性。摘要未列各应用的实际迭代预算，也未显示共享模型跨方程。",
+      "research_utility": [
+        "data_evaluation",
+        "transferable_method"
+      ]
+    },
+    "2611.27351": {
+      "direction": "D",
+      "score_relevance": 4,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "直接学习三维流体与出口 ODE 耦合解。渠道和一例肺动脉的范围有限。压力分解、规范条件与质量平衡缓解接口量纲差异。",
+      "representation": "网格无关的连续场网络及压力分解",
+      "conditioning": "周期时间、解剖几何与 RCR 出口",
+      "pretraining": null,
+      "evaluation": "二维标准渠道和三维肺动脉仿真，比较流量、压力和速度场",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "稳态及脉动血流",
+        "流体与 RCR 出口 ODE 耦合"
+      ],
+      "generalization_axes": null,
+      "contribution_summary": "在无网格 PINN 中联合求解脉动流与动态 Windkessel 出口模型，并分开处理基准压力与局部压差。",
+      "method_summary": "增加压力规范、出口方程初值及全局质量约束，用 Fourier 时间嵌入表达周期。作者先在二维渠道验证，再与肺动脉仿真数据比较。",
+      "research_relation": "可用于设计 PDE 域与低维边界专家之间的接口，检查整体压力水平和驱动局部流动的压差。",
+      "limitations": "摘要只有一例患者特定几何，局部压力仍有偏差。对临床噪声的稳健性待检验，仿真结果尚不足以说明一般迁移。",
+      "research_utility": [
+        "transferable_method",
+        "diagnostic"
+      ]
+    },
+    "2611.27582": {
+      "direction": "D/B",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "直接诊断训练对学习式粗空间预条件的贡献。覆盖 Poisson 与三维弹性及高对比条件。相同粗维数比较随机与训练基，并把能量范数和可平滑性分开。",
+      "representation": "子域约束的 DeepONet 主干粗基，弹性额外考虑刚体模态",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "固定粗维数，对比随机基、多项式、L2 训练和能量训练的共轭梯度迭代数",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "Poisson 方程",
+        "三维线弹性"
+      ],
+      "generalization_axes": [
+        "系数对比度",
+        "粗空间维数",
+        "训练误差范数"
+      ],
+      "contribution_summary": "在常系数和高对比问题中，用等维粗空间检验 DeepONet 主干基是否因训练获益。",
+      "method_summary": "作者证明一维下随机主干基满足条件时近似低次多项式。Poisson 和弹性实验显示常规 L2 训练有时增加迭代，能量训练可改善高对比情形。",
+      "research_relation": "为学习式椭圆求逆专家设置随机基、解析基和能量训练对照，并检查增益来自目标函数还是额外自由度。",
+      "limitations": "理论限于一维，数值结果针对两层 Schwarz 的所选问题。高对比弹性最优结果还使用刚体模态增强。",
+      "research_utility": [
+        "diagnostic",
+        "data_evaluation",
+        "transferable_method"
+      ]
+    },
+    "2611.28163": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "保守 SPDE 的降阶路径与学习潜变量模型相关。证据为 Dean–Kawasaki 型及指定闭合。指出轨迹降阶与分布降阶因噪声诱导漂移一般不交换。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "Dean–Kawasaki 型守恒随机 PDE"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.28190": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "界面未知通量用学习闭合与扩散专家直接相关。范围为低压渗碳。摘要给出约束、辨识及在线适配的形式化方案，缺少定量验证。",
+      "representation": null,
+      "conditioning": "气体–金属界面过程条件及浓度、质量增益观测",
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.28267": {
+      "direction": "B/C",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "对神经算子在屈服、速度尺度和参数域外的失效进行诊断。物理单一，结论对极端工况数据配比有直接启发。表示和梯度损失消融配合少量补样。",
+      "representation": "物理注意力算子输入的对数速度表示",
+      "conditioning": "速度场与流态参数，另试发育中快照",
+      "pretraining": null,
+      "evaluation": "对比参数内插与外推、塞状流和表示或损失消融",
+      "training_pdes": [
+        "稳态 Bingham 槽流"
+      ],
+      "evaluation_pdes": [
+        "稳态 Bingham 槽流"
+      ],
+      "generalization_axes": [
+        "训练外速度尺度",
+        "未见塞状流条件",
+        "发育中快照到稳态"
+      ],
+      "contribution_summary": "系统区分 RheOFormer 在 Bingham 槽流中由速度尺度、未见流态与塞状区引起的误差。",
+      "method_summary": "试验对数速度表示、梯度感知损失和少量定向补样。作者报告一张发育中快照也可用于稳态预测。",
+      "research_relation": "可参照其按物理状态划分训练和留出条件的做法，评估极端工况补样的边际作用。",
+      "limitations": "采用简单槽道和一种本构关系，流态诊断未覆盖复杂几何及瞬态耦合。",
+      "research_utility": [
+        "data_evaluation",
+        "diagnostic",
+        "transferable_method"
+      ]
+    },
+    "2611.28315": {
+      "direction": "D/A",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "随机谱算子长时模拟直接相关。单一气候系统内覆盖天气、气候和多分辨率。噪声条件归一化、谱能得分和分组瓶颈形成清晰组合。",
+      "representation": "球面 Fourier 神经算子与分组谱瓶颈",
+      "conditioning": "归一化注入的噪声及气候强迫",
+      "pretraining": null,
+      "evaluation": "ERA5 频谱、集合离散度、长期气候及 1° 与 4° 检查点",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "时间步长",
+        "空间分辨率",
+        "天气与气候时间尺度"
+      ],
+      "contribution_summary": "ACE2.5-ERA5 用随机自回归球面谱算子改善降水小尺度结构和集合天气预报。",
+      "method_summary": "以 CRPS 配合谱能量得分训练噪声条件归一化，并用分组卷积作谱瓶颈。日步模型对比原系统吞吐量还受步长改变影响。",
+      "research_relation": "可对照长时稳定、谱尾保真和不确定性校准，避免只用确定性点误差判定多物理滚动质量。",
+      "limitations": "作者报告的千年稳定性在重复气候强迫下获得。年际全球温度变异尚未校准，日步和六小时模型有不同目标。",
+      "research_utility": [
+        "core_model",
+        "data_evaluation",
+        "transferable_method"
+      ]
+    },
+    "2611.28393": {
+      "direction": "D/B",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "直接诊断物理约束网络的高频和高阶求解障碍。三类 PDE 上分离架构、优化和数值精度。浅层多项式表示配套可逼近与收敛分析。",
+      "representation": "浅层可学习多项式展开",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "Helmholtz、梁振动及 Allen–Cahn，比较解、导数误差与训练成本",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "Helmholtz 方程",
+        "Euler–Bernoulli 梁方程",
+        "Allen–Cahn 方程"
+      ],
+      "generalization_axes": null,
+      "contribution_summary": "PI-SUPN 以浅层可学习多项式展开缓解深层复合引入的优化困难。",
+      "method_summary": "比较架构、FP64 与曲率感知优化器，作者报告高频 Helmholtz 主要受架构影响，高阶梁振动还依赖高精度和优化器。",
+      "research_relation": "可在波动和 Helmholtz 专家验收中分别检查表示误差、优化误差与浮点误差。",
+      "limitations": "摘要覆盖三个受控问题，未证明对一般几何、长时求解或固定预算推理的提升。",
+      "research_utility": [
+        "diagnostic",
+        "transferable_method"
+      ]
+    },
+    "2611.28418": {
+      "direction": "B/D",
+      "score_relevance": 3,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "固定 CFD 查询预算的多保真协议与代理评测相关。限于跨声速翼型设计，有多搜索算法参与。将求解有效性和得分解耦并公开评价日志。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "代理加顺序 CFD，按预算分别记有效性和气动质量",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "分布外机翼设计",
+        "低到高保真"
+      ],
+      "contribution_summary": "WingBench 把气动代理与可返回失败类型的高保真 CFD 放进统一设计查询基准。",
+      "method_summary": "在固定高保真调用次数下评估预测引导的提案，将可求解性和所荐设计质量分报。作者提供 6629 条 CFD 评估记录。",
+      "research_relation": "可借鉴其高保真调用预算与失败记账，比较代理在激进设计分布和极端工况中的适用范围。",
+      "limitations": "基准任务是设计搜索。摘要指出算法先验信息和总开销不齐，排名无法视作严格同算力比较。",
+      "research_utility": [
+        "data_evaluation",
+        "diagnostic"
+      ]
+    },
+    "2611.28432": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "空间变系数反应–扩散与代理建模有关，核心为生态参数推断。单一真实区域限制外推。均匀化近似与零膨胀观察分布构成方法。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.28435": {
+      "direction": "C/B",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "直接评估无网格代理在少量新几何数据下的迁移。两组车身任务支持数据效率和防遗忘。等目标预算与回放比例消融有明确价值。",
+      "representation": "无网格神经代理，表面或表面与体场联合预测",
+      "conditioning": null,
+      "pretraining": "汽车气动已有几何仿真预训练，随后采用不同预算微调",
+      "evaluation": "相同目标样本预算比较从头训练，留出旧设计比较场 MAE 与不同回放比例",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "SUV 到皮卡几何",
+        "未见特征组合",
+        "目标训练样本数量",
+        "旧任务保持"
+      ],
+      "contribution_summary": "汽车气动代理在 SUV 到皮卡迁移中节省目标数据，并通过旧样本回放保留原任务性能。",
+      "method_summary": "先在 SHIFT-SUV 的 1981 个案例训练后微调不同规模的 SHIFT-Truck；独立 DrivAerML 实验比较无回放、半量与全量回放。",
+      "research_relation": "可作为点云代理的域适配和旧知识保留基线，并同时报告目标学习曲线与旧任务的误差回退。",
+      "limitations": "两个实验独立，验证限于车身空气动力学。回放保留收益依赖可访问的旧数据，未给统一训练成本。",
+      "research_utility": [
+        "core_model",
+        "data_evaluation"
+      ]
+    },
+    "2611.28556": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "研究从轨迹识别算子及其参数，属于前向求解的相邻任务。覆盖分数阶与非局部扩散。阈值回归交替更新参数和系数并给出局部理论。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "分数阶 PDE",
+        "非局部扩散"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.28639": {
+      "direction": "D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "学习局部模板的策略迭代直接求解退化 HJB 和 Isaacs。五到五十维对照凸显高维适用性，主要限于同类最优控制方程。将神经评估、单调差分和分离偏差界结合。",
+      "representation": "有限差分局部模板采样与神经线性子问题近似",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "同时间预算对比 PINN，三配对种子、原退化解与独立网格参考",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "退化 Hamilton–Jacobi–Bellman 方程",
+        "Isaacs 方程"
+      ],
+      "generalization_axes": [
+        "空间维数",
+        "秩亏扩散",
+        "有限控制集"
+      ],
+      "contribution_summary": "用神经网络局部近似半离散策略迭代中的线性方程，避免全张量网格存储。",
+      "method_summary": "人工黏性构造单调差分，分别控制策略评估、梯度和终端误差。作者报告五十维等训练时长下较直接 PINN 的平均相对 L2 误差约低四成。",
+      "research_relation": "提供高维神经–数值混合的可比方案，可用独立数值参考拆解人工黏性偏差和代理误差。",
+      "limitations": "证据以退化最优控制的制造解和有限控制集博弈为主，未给通用几何迁移或在线宏步代价。",
+      "research_utility": [
+        "transferable_method",
+        "data_evaluation"
+      ]
+    },
+    "2611.28859": {
+      "direction": "D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "直接解决相场 PDE 的刚性和窄界面。两类相场方程与多种消融支持一定通用性。一阶辅助变量、独立随机基及化学势尺度化组成实质方法。",
+      "representation": "独立随机特征基表示各物理变量，时空基可致密或可分",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "与高阶形式和 PINN 比较，考察相对 L2 和绝对 L∞",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "Allen–Cahn 方程",
+        "Cahn–Hilliard 方程"
+      ],
+      "generalization_axes": null,
+      "contribution_summary": "将相场方程改写为一阶系统，以分场随机基近似并降低训练优化维度。",
+      "method_summary": "冻结随机隐藏层，将训练化为可由 Newton 类方法处理的输出系数最小二乘。对 Cahn–Hilliard 缩放化学势，并对比残差重加权、采样与基函数构造。",
+      "research_relation": "可作为相变专家的数值参考，尤其用于区分表达尺度、残差尺度和高阶微分带来的误差。",
+      "limitations": "摘要所报误差改善来自给定基准的逐问题求解，不提供一次训练跨工况的算子实验。",
+      "research_utility": [
+        "transferable_method",
+        "diagnostic"
+      ]
+    },
+    "2611.28864": {
+      "direction": "D/A",
+      "score_relevance": 4,
+      "score_generality": 3,
+      "score_innovation": 3,
+      "reason": "直接构建可复用的动力学碰撞专家。光滑训练后在不连续分布和三类流动场景复用。增益损失结构及投影修正与非负、熵耗散分析共同构成贡献。",
+      "representation": "速度分布上的非线性碰撞增益与损失表征",
+      "conditioning": "输入分布函数和气体密度",
+      "pretraining": "在光滑分布上训练碰撞近似",
+      "evaluation": "相对 Fourier 谱计算比较精度成本，并嵌入三个动力学流动求解器",
+      "training_pdes": [
+        "Boltzmann 碰撞映射，恒定碰撞核"
+      ],
+      "evaluation_pdes": [
+        "Boltzmann Couette 流",
+        "Boltzmann 正激波",
+        "Boltzmann 二维顶盖驱动空腔流"
+      ],
+      "generalization_axes": [
+        "光滑到不连续分布",
+        "跨动力学流动工况嵌入"
+      ],
+      "contribution_summary": "学习 Boltzmann 碰撞映射，并显式维持质量、动量和能量守恒及熵耗散。",
+      "method_summary": "维持增益损失和密度平方律，以矩投影与熵修正处理约束，并使 Maxwell 平衡分布的碰撞项为零。正谱隙是指数松弛证明的条件。",
+      "research_relation": "可作为独立碰撞或局地闭合专家，以训练外分布、不同求解器嵌入和离散约束作为验收指标。",
+      "limitations": "数值结果用恒定碰撞核。对真实分子碰撞律、稀薄复杂边界及固定宏步算力的可迁移性仍待评估。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2611.28912": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "将仿真退化数据用于 EUV 图像恢复，与正向 PDE 主要通过数据途径相连。验证聚焦 MCP 探测器和有限波长。无需实验成对数据的残差训练有应用价值。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.28937": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "多频波传播网络与电磁表示有交集，目标是衍射器件反设计。验证集中于红外光学。依据传播理论拆分频率子网络是主要改动。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.28963": {
+      "direction": "C/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "受质量平衡约束的水文代理揭示预测精度和干预响应的差异。覆盖测站及局部和区域强迫，区域范围有限。物理观测算子与作用尺度对照是创新。",
+      "representation": "由卫星观测算子关联的潜在土壤水状态",
+      "conditioning": "降雨驱动与观测通道",
+      "pretraining": null,
+      "evaluation": "七年卫星观测，28 个探针，比较平衡模型和神经转移的两种干预规模",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "局部与区域强迫干预",
+        "卫星观测配置"
+      ],
+      "contribution_summary": "LandWM 用物理观测算子定位潜态的水文含义，并用守恒平衡表达降雨驱动。",
+      "method_summary": "在多年卫星观测训练并与站点探针比较。用局部和区域降雨干预检查守恒转移与通用递归转移，作者报告两者的响应排序随尺度改变。",
+      "research_relation": "可借鉴成组的源项干预考察共享主干和响应专家，分别验证局地、全域强迫和潜态可辨识性。",
+      "limitations": "证据限于美国南部大平原。反事实降雨的响应主要以自然事件类比及模型对照评估，区域强迫下守恒模型偏弱。",
+      "research_utility": [
+        "diagnostic",
+        "data_evaluation",
+        "transferable_method"
+      ]
+    },
+    "2611.29050": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "守恒型平衡层的有符号灵敏度与耦合模块相关，未验证 PDE 解场。覆盖多类单调占有律及一个非生物物理实例。用残差雅可比的可检条件刻画响应符号是理论增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.29190": {
+      "direction": "D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "增量压缩和超降阶直接加速非线性参数化 PDE。实验含非仿射问题，但未提供跨方程共享表示。增量 TT 和嵌套 TT-DEIM 联合压缩在线非线性成本。",
+      "representation": "流式张量列车降阶快照和嵌套 TT-DEIM",
+      "conditioning": "PDE 参数",
+      "pretraining": null,
+      "evaluation": "对比不超降阶的 TT-Galerkin，报告平均误差和在线成本",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "非线性和非仿射参数条件"
+      ],
+      "contribution_summary": "直接从时序张量列车快照更新降阶基，并对高代价非线性项施加嵌套超降阶。",
+      "method_summary": "以流式低秩 TT 压缩构造表示，以 TT-DEIM 减少在线评估。作者报告与不超降阶 TT-Galerkin 接近的平均误差。",
+      "research_relation": "适合作为压缩预算态的经典对照，检查节省的是基底存储、在线非线性计算还是两者。",
+      "limitations": "作者报告约 8 至 1500 倍是相对指定 TT-Galerkin 基线的在线加速区间。摘要未给训练总成本和通用跨几何测试。",
+      "research_utility": [
+        "transferable_method"
+      ]
+    },
+    "2611.29334": {
+      "direction": "D/C",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "混合神经算子直接用于长时间结构响应预测。给出未见海况和超训练时间窗，验证系统仍为单平台。选择性状态空间与注意力及跨窗状态衔接是主要方法。",
+      "representation": "选择性状态空间、全注意力和跨窗状态",
+      "conditioning": "系统物理参数与风浪驱动",
+      "pretraining": null,
+      "evaluation": "与纯注意力、纯状态空间、Fourier 和 DeepONet 对比窗口、疲劳和极限载荷误差",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "超训练时间窗",
+        "未见波段海况"
+      ],
+      "contribution_summary": "DeepOJamba 结合状态空间递推和全注意力，以同一算子处理环境载荷和长历史结构响应。",
+      "method_summary": "物理参数条件化配合跨序列预测状态传递。作者在海上风机的风浪载荷仿真中报告较低疲劳和极限载荷误差。",
+      "research_relation": "可作为混合长时间表示的对照，将跨时间窗状态误差和累计健康或载荷指标分开测量。",
+      "limitations": "摘要验证一台 15 MW 单桩海上风机，范围不含跨结构迁移，长时预测仍有状态传递。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2611.29341": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "条件扩散生成雷达测量，物理正向求解露出有限。四个下游估计器支持任务内迁移。回波潜变量与姿态特征的对齐是主要增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.29612": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "大模型编辑多相流仿真输入，关联主要求解前处理。四项基准展示不同任务和规模。直接修改仿真输入并以求解结果评价是增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.29922": {
+      "direction": "D/B",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "针对奇异边界上的神经 PDE 求解和基线诊断。证据覆盖多类边界但仅 Laplace 方程。解析奇异项富集与仅边界训练的对照有价值。",
+      "representation": "全纯网络与角点奇异解析基",
+      "conditioning": "边界条件和内角",
+      "pretraining": null,
+      "evaluation": "六个奇异基准和额外变体，比较解误差及领先奇异系数",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "二维 Laplace 方程"
+      ],
+      "generalization_axes": [
+        "边界条件与角点几何"
+      ],
+      "contribution_summary": "在输出自动为调和函数的全纯网络中加入由角点和边界条件确定的奇异基，改善 Laplace 单问题求解。",
+      "method_summary": "用六项奇异基准比较神经网络、奇异基最小二乘及更丰富经典近似。作者明确区分解析基已张成真解的情形。",
+      "research_relation": "可用于测试边界奇异和网格敏感性，以解析分量基线识别神经主干带来的误差改善。",
+      "limitations": "适用二维 Laplace 和已知奇异结构。更丰富的经典近似仍能达到更高精度，无证据支持跨方程迁移。",
+      "research_utility": [
+        "diagnostic",
+        "transferable_method"
+      ]
+    },
+    "2611.29940": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "裁剪域高阶 PDE 对形状表示与边界处理有借鉴。二维优化和三维双调和测试未涉及学习。最小稳定化的 Nitsche 边界处理和统一界面表示是贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.30153": {
+      "direction": "C/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "参数化相场算子直接涉及受条件驱动的求解。一个 Allen–Cahn 模型跨界面宽度和几何。扩散–反应结构与生成目标权重的超网络结合，并给出条件滚动界。",
+      "representation": "紧凑扩散–反应目标网络与参数超网络",
+      "conditioning": "漫界面宽度与输入相场形状",
+      "pretraining": null,
+      "evaluation": "对比逐宽度专家，测试域内、宽度及形状域外，另给条件滚动误差界",
+      "training_pdes": [
+        "Allen–Cahn 方程"
+      ],
+      "evaluation_pdes": [
+        "Allen–Cahn 方程"
+      ],
+      "generalization_axes": [
+        "漫界面宽度",
+        "初始几何形状"
+      ],
+      "contribution_summary": "IADR 以单个参数化扩散–反应算子覆盖多种漫界面宽度，保持与相场机理一致的模块结构。",
+      "method_summary": "超网络以界面宽度为输入生成目标网络权重。作者报告能匹配逐宽度专家的域内精度并保留跨形状泛化。",
+      "research_relation": "为相场专家的尺度条件化和扩散–反应模块接口提供直接对照，可用于观察域外界面厚度下的退化。",
+      "limitations": "证据限于 Allen–Cahn 平均曲率流。滚动界依赖一致性和稳定性，摘要未说明跨方程和复杂相变耦合。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2611.30341": {
+      "direction": "C/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "直接解决非规则表面上的算子迁移和映射代价。三套车身数据支持几何泛化考察，仍为同类表面预测。流匹配学习共享球面重参数化并替代逐几何求图是关键改进。",
+      "representation": "不规则表面点到球面规则网格，采用 FNO 或 SFNO",
+      "conditioning": null,
+      "pretraining": "以预计算最优传输图监督流匹配，再联合微调",
+      "evaluation": "ShapeNet-Car、AhmedML 与 DrivAerNet++，比较表面压力、阻力和大网格耗时",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "未见车身几何",
+        "表面网格规模"
+      ],
+      "contribution_summary": "FMSNO 学习可在未见网格上单次执行的球面重参数化，以规则网格运行谱神经算子。",
+      "method_summary": "先用最优传输映射监督流匹配，再联合优化几何与 CFD 目标。表面特征散射到球面网格，预测后插值回原表面。",
+      "research_relation": "可对照统一点云编码的映射开销和回插误差，尤其是车身表面等集中采样的几何。",
+      "limitations": "摘要只验证车身压力和阻力。球面映射对复杂拓扑或耦合域的适用性未说明。354 倍是指定基线和百万点网格的测量。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2611.30387": {
+      "direction": "C/D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "零样本图算子迁移对表示设计有参考，主任务是电网状态估计。单网训练在多个网络检验迁移。导纳条件的核和尺度不变树编码提供机制。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.30470": {
+      "direction": "D/B",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "解析系统算子识别与求解器训练输入设计间接相关。例子跨 ODE 和 PDE。用输入退化集的零一律说明何时单条输入足以辨识。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.30804": {
+      "direction": "D",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "随机特征理论借鉴 PDE 逼近，主任务是随机最优控制。给出多类算例及轨迹目标误差上界。宽度与轨迹数的误差权衡、字典增剪为方法增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.31211": {
+      "direction": "B/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "直接检验神经 PDE 输出和传统求解器的正确性。相同物理问题横跨多类求解器。可独立检查的守恒证书同时发现网格收敛验证的盲点。",
+      "representation": "低阶系数或自由节点场，证书含电势与守恒电流",
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "对比有限元和神经代理，在训练范围内外估计证书界并诊断错误",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "训练范围内外",
+        "网格细化与能量范数"
+      ],
+      "contribution_summary": "用允许的电势和严格电荷守恒的电流作为可独立检查的证书，将求解输出转换为所定模型下的误差界。",
+      "method_summary": "将同一检查器用于有限元、低阶神经代理和 FNO。作者通过带缺陷求解器、域内外数据和局部细化检验界的有效性和宽度。",
+      "research_relation": "可为守恒专家构建独立验收基准，将生成场能量误差、离散守恒和实际界宽分开评估。",
+      "limitations": "验证局限于一种电学定解问题。证书保证相对规定模型的误差，域外或网格不合适时界仍可能很宽。",
+      "research_utility": [
+        "data_evaluation",
+        "diagnostic",
+        "transferable_method"
+      ]
+    },
+    "2611.31226": {
+      "direction": "D",
+      "score_relevance": 3,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "界面反应–对流–扩散解析解可作前向验证，未覆盖学习算子泛化。适用一维线域与指定界面。含低阶项和非齐次界面条件的积分表示是贡献。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "一维反应–对流–扩散界面问题"
+      ],
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.31463": {
+      "direction": "D",
+      "score_relevance": 1,
+      "score_generality": 1,
+      "score_innovation": 2,
+      "reason": "流体仿真是飞行几何控制的应用背景。验证限于同一构型及扰动条件。时变惯量纳入可控性分析是理论改动。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null
+    },
+    "2611.31479": {
+      "direction": "C/A",
+      "score_relevance": 4,
+      "score_generality": 3,
+      "score_innovation": 3,
+      "reason": "直接研究在未见图上共享物理代理并行执行时间预测。河网、流场和交通验证提供较好广度。将时间块与拓扑无关空间混合分开，并控制三类信息泄漏。",
+      "representation": "不规则图节点上的局部时间算子与谱或注意力空间混合",
+      "conditioning": "河网边界，图拓扑与节点特征",
+      "pretraining": null,
+      "evaluation": "长江至密西西比河零样本迁移、跨几何 Navier–Stokes、跨城交通",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "河网洪水波传播",
+        "Navier–Stokes"
+      ],
+      "generalization_axes": [
+        "未见图拓扑",
+        "未见几何",
+        "训练几何数量与相似度"
+      ],
+      "contribution_summary": "将图上时序代理分解为图无关的时间算子和无图专有学习参数的空间混合器，支持未见图推理。",
+      "method_summary": "给出固定谱与学习注意力两类空间混合实现，非递归时间算子可并行评估。训练和测试时控制特征、权重和数据分布对图身份的泄漏。",
+      "research_relation": "可用于设计统一点云上独立时间专家与共享空间模块的基线，同时测量训练几何数量和相似度的作用。",
+      "limitations": "各任务分别验证，并无同一模型跨方程结果。河网为带边界的操作评测，三类任务的速度和误差口径不同。",
+      "research_utility": [
+        "core_model",
+        "data_evaluation",
+        "transferable_method"
+      ]
+    },
+    "2611.31486": {
+      "direction": "D/B",
+      "score_relevance": 2,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "研究 PDE 约束设计中的可行潜空间，与前向基座的关系间接。几何基准和仿真器验证覆盖多批设计。潜路径约束与生成条件自洽是增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": null,
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": null,
+      "appendix": true
+    },
+    "2611.31526": {
+      "direction": "B/C",
+      "score_relevance": 4,
+      "score_generality": 3,
+      "score_innovation": 2,
+      "reason": "直接涉及神经算子评测可靠性。多架构、约 4.6 万次训练和多种离散让结论具有广泛方法价值。分解初始化、采样和输出离散贡献是诊断增量。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "约 4.6 万个网络，比较多架构相对 L2 分布、方差来源及分位数稳定性",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "输出采样密度与空间分布",
+        "数据函数抽样",
+        "初始化敏感性"
+      ],
+      "contribution_summary": "将神经算子误差的不确定性按数据函数采样、输出离散和初始化分开诊断。",
+      "method_summary": "构建跨数据集实例、初始化和输出离散的集成，比较相对 L2 误差分布及单函数分位数。作者发现输出采样变化可反转架构排序。",
+      "research_relation": "可用于点云分辨率对照和专家增益实验，保持重复种子和评测采样协议可追踪。",
+      "limitations": "摘要未列举全部方程和预算。总体误差分布的可靠性无法直接外推到单个测试函数的区间。",
+      "research_utility": [
+        "data_evaluation",
+        "diagnostic"
+      ]
+    },
+    "2611.31542": {
+      "direction": "D/C",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "直接研究局部动力学与连续域之间的双向热传输求解。一个训练算子跨多个位置和开关工况复用，几何和材料仍固定。线性化代理生成接口数据并配合守恒耦合，是成套方法。",
+      "representation": "局部温度和通量场，基底使用 H(div) 混合有限元通量",
+      "conditioning": "鳍片加热状态和基底界面温度",
+      "pretraining": "用线性化耦合代理提供接口温度来训练局部 DeepONet",
+      "evaluation": "三维 100 鳍阵列留出开关模式，对比直接 BTE–Fourier 耦合",
+      "training_pdes": [
+        "声子 Boltzmann 输运"
+      ],
+      "evaluation_pdes": [
+        "声子 Boltzmann 输运与 Fourier 热传导耦合"
+      ],
+      "generalization_axes": [
+        "未见开关模式",
+        "跨鳍片位置复用"
+      ],
+      "contribution_summary": "用预训练 DeepONet 替代局部声子输运求解，同时保留共享基底的 Fourier 热传导。",
+      "method_summary": "线性化耦合代理生成训练接口温度，能量平衡约束学习算子。两域经 Schwarz 迭代交换温度和法向热流，并用 Aitken 松弛。",
+      "research_relation": "为独立专家与连续求解器共享界面提供实例，可比较温度、通量匹配及训练时是否需要全耦合轨迹。",
+      "limitations": "摘要仅验证一类理想化硅鳍阵列。约 180 倍的作者报告排除了基底的一次分解，且耦合仍需迭代。",
+      "research_utility": [
+        "transferable_method",
+        "core_model"
+      ]
+    },
+    "2611.31611": {
+      "direction": "D/B",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "面向离散 PDE 的求解器自动组合。声学、弹性及二维三维热弹耦合提供多案例。六目标 Pareto 搜索同时组合预条件、Krylov 与学习算子。",
+      "representation": null,
+      "conditioning": null,
+      "pretraining": null,
+      "evaluation": "比较单代理和经典基线，测量候选收敛、迭代数、执行时间和误差",
+      "training_pdes": null,
+      "evaluation_pdes": [
+        "三维声散射",
+        "三维弹性",
+        "二维动态热弹性",
+        "三维动态热弹性"
+      ],
+      "generalization_axes": null,
+      "contribution_summary": "多智能体求解器搜索返回一组精度与代价不同的混合求解配置，供离散 PDE 按预算选用。",
+      "method_summary": "代理从预条件、块分解、Krylov 方法和神经算子构造候选，再用非支配排序演化按六项量实测筛选。",
+      "research_relation": "可将搜索协议用于比较不同专家组合的实测收益，并分别统计配置开销与执行代价。",
+      "limitations": "论文只报告四个问题。在线加速无法直接代表搜索总开销，摘要未证明得到的配置跨未知几何通用。",
+      "research_utility": [
+        "data_evaluation",
+        "transferable_method"
+      ]
+    },
+    "2611.31651": {
+      "direction": "C/D",
+      "score_relevance": 3,
+      "score_generality": 2,
+      "score_innovation": 2,
+      "reason": "直接比较预训练潜扩散对非 RGB 科学输入的适配。三种主干和四项任务提供迁移证据，PDE 实例集中于风场。用预训练去噪得分约束可训练编码器是主要增量。",
+      "representation": "可调 VAE 潜变量，支持多通道输入",
+      "conditioning": null,
+      "pretraining": "复用预训练图像或视频潜扩散先验，微调 VAE",
+      "evaluation": "三种扩散主干，比较冻结、仅解码器微调和无锚定微调",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "RGB 到非 RGB 物理数据",
+        "输入通道数变化",
+        "跨任务适配"
+      ],
+      "contribution_summary": "扩散先验锚定允许微调 VAE 编码器，缓解冻结编码器对新物理通道的表达限制。",
+      "method_summary": "用得分蒸馏更新把新潜变量推向预训练去噪器擅长的区域。作者汇报四项任务相对冻结 VAE 的预测误差下降 7.5%。",
+      "research_relation": "可作为物理场编码器变更通道数时的对照，同时检查新表示的保真度与已有主干的兼容性。",
+      "limitations": "摘要仅列一项风流仿真任务，未提供风场专属增益、守恒指标或跨方程迁移。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    },
+    "2612.11789": {
+      "direction": "A/D",
+      "score_relevance": 4,
+      "score_generality": 2,
+      "score_innovation": 3,
+      "reason": "自由面和湿表面共用紧凑表示，直接涉及多域算子架构。公开船舶基准覆盖两个预测域，通用性仍属单应用。扰动先验驱动的自适应分区与加权聚合具有明确新意。",
+      "representation": "自由表面与参数化湿表面共享四叉分区 token，求积加权",
+      "conditioning": "船体几何和显式运行工况，连续坐标查询",
+      "pretraining": null,
+      "evaluation": "ShipBenchv2，匹配前向预算，625 个主干 token，评价 Flow NRMSE 和 Hull 压力系数 RMSE",
+      "training_pdes": null,
+      "evaluation_pdes": null,
+      "generalization_axes": [
+        "非均匀双域采样",
+        "船型与工况任务"
+      ],
+      "contribution_summary": "APPv2 用统一 token 序列表示船舶自由面与湿表面，同时预测自由面场和船体压力。",
+      "method_summary": "以船体扰动先验引导广义四叉分区，按求积权重聚合非均匀样本，用工况编码和连续坐标查询接入 OFormer。",
+      "research_relation": "可作为点云双域压缩与界面细节保真的对照，比较同预算下两域是否互相受益。",
+      "limitations": "摘要限于 ShipBenchv2。经过工况适配的分区对未见物理和复杂多域拓扑的泛化未给出，流场 NRMSE 仍约六成。",
+      "research_utility": [
+        "core_model",
+        "transferable_method"
+      ]
+    }
+  }
 }
