@@ -4,16 +4,16 @@
 
 | 项目 | 数量 |
 |---|---:|
-| papers | 592 |
-| selected_arxiv_ids | 481 |
+| papers | 631 |
+| selected_arxiv_ids | 520 |
 | reported_formal | 185 |
 | conflicts | 8 |
 | legacy_unverified | 419 |
 | missing_title | 3 |
-| missing_authors | 301 |
-| daily_files | 112 |
+| missing_authors | 299 |
+| daily_files | 113 |
 | weekly_files | 16 |
-| structured_runs | 70 |
+| structured_runs | 71 |
 
 ## 待核验冲突
 

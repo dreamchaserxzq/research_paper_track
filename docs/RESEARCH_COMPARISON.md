@@ -9,6 +9,7 @@
 | [Towards a Foundation Model for Partial Differential Equations: Multi-Operator Learning and Extrapolation](https://arxiv.org/abs/2404.12355) | unknown | unknown | unknown | unknown | unknown | legacy_unverified |
 | [Poseidon: Efficient Foundation Models for PDEs](https://arxiv.org/abs/2405.19101) | true_foundation_model | unknown | unknown | unknown | unknown | conflict_pending |
 | [VICON: Vision In-Context Operator Networks for Multi-Physics Fluid Dynamics Prediction](https://arxiv.org/abs/2411.16063) | foundation_model_candidate | unknown | unknown | unknown | unknown | legacy_unverified |
+| [The Well: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning](https://arxiv.org/abs/2412.00568) | unknown | unknown | 流体动力学, 声散射, 磁流体动力学 | 不同物理家族, 异构数值模拟数据 | unknown | source_checked |
 | [BCAT: A Block Causal Transformer for PDE Foundation Models for Fluid Dynamics](https://arxiv.org/abs/2501.18972) | unknown | unknown | unknown | unknown | unknown | legacy_unverified |
 | [SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs](https://arxiv.org/abs/2505.18511) | enabling_method | unknown | unknown | 跨随机 PDE, 维度, 边界, 噪声 | [链接](https://github.com/DeepIntoStreams/SPDEBench) | source_checked |
 | [Overtone: Cyclic Patch Modulation for Clean, Efficient, and Flexible Physics Emulators](https://arxiv.org/abs/2507.09264) | unknown | unknown | unknown | unknown | unknown | legacy_unverified |

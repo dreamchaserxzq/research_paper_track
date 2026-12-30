@@ -44,6 +44,7 @@
 | Physics-Informed Transformation Toward Improving the Machine-Learned NLTE Models of ICF Simulations | [2411.08789](https://arxiv.org/abs/2411.08789) | unknown | preprint | legacy_unverified |
 | VICON: Vision In-Context Operator Networks for Multi-Physics Fluid Dynamics Prediction | [2411.16063](https://arxiv.org/abs/2411.16063) | A, C | accepted | legacy_unverified |
 | Data-driven discovery of a heat flux closure for electrostatic plasma phenomena | [2411.18358](https://arxiv.org/abs/2411.18358) | unknown | preprint | legacy_unverified |
+| The Well: a Large-Scale Collection of Diverse Physics Simulations for Machine Learning | [2412.00568](https://arxiv.org/abs/2412.00568) | B | preprint | source_checked |
 | Machine learning-based moment closure model for the linear Boltzmann equation with uncertainties | [2412.01932](https://arxiv.org/abs/2412.01932) | unknown | preprint | legacy_unverified |
 | A physics-constrained deep learning treatment of runaway electron dynamics | [2412.12980](https://arxiv.org/abs/2412.12980) | unknown | published | legacy_unverified |
 | Physics Consistent Machine Learning Framework for Inverse Modeling with Applications to ICF Capsule Implosions | [2412.20192](https://arxiv.org/abs/2412.20192) | unknown | preprint | legacy_unverified |
@@ -77,6 +78,7 @@
 | SetONet: A Set-Based Operator Network for Solving PDEs with Variable-Input Sampling | [2505.04738](https://arxiv.org/abs/2505.04738) | unknown | preprint | legacy_unverified |
 | Physics-informed Temporal Alignment for Auto-regressive PDE Foundation Models | [2505.10930](https://arxiv.org/abs/2505.10930) | A, C | published | legacy_unverified |
 | Reformulating Neural Operators in $d+1$ Dimensions for Embedding Evolution | [2505.11766](https://arxiv.org/abs/2505.11766) | unknown | accepted | source_checked |
+| Stable Nonlinear Dynamical Approximation with Dynamical Sampling | [2505.11938](https://arxiv.org/abs/2505.11938) | D | preprint | source_checked |
 | RT-APNN for Solving Gray Radiative Transfer Equations | [2505.14144](https://arxiv.org/abs/2505.14144) | unknown | preprint | legacy_unverified |
 | SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs | [2505.18511](https://arxiv.org/abs/2505.18511) | B | accepted | source_checked |
 | Geometry Aware Operator Transformer as an efficient and accurate neural surrogate for PDEs on arbitrary domains | [2505.18781](https://arxiv.org/abs/2505.18781) | unknown | published | legacy_unverified |
@@ -142,6 +144,7 @@
 | SPUS: A Lightweight and Parameter-Efficient Foundation Model for PDEs | [2510.01370](https://arxiv.org/abs/2510.01370) | A | preprint | legacy_unverified |
 | Accelerating Kinetic Plasma Simulations with Machine Learning Generated Initial Conditions | [2510.01977](https://arxiv.org/abs/2510.01977) | unknown | preprint | legacy_unverified |
 | A comprehensive comparison of neural operators for 3D industry-scale engineering designs | [2510.05995](https://arxiv.org/abs/2510.05995) | B | preprint | legacy_unverified |
+| Learning to Assimilate: Amortized Control for Autoregressive Diffusion | [2510.06637](https://arxiv.org/abs/2510.06637) | C, D | preprint | source_checked |
 | GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations | [2510.07314](https://arxiv.org/abs/2510.07314) | unknown | preprint | legacy_unverified |
 | Machine Learning-Integrated Hybrid Fluid-Kinetic Framework for Quantum Electrodynamic Laser Plasma Simulations | [2510.11174](https://arxiv.org/abs/2510.11174) | unknown | preprint | legacy_unverified |
 | Learning interpretable closures for thermal radiation transport in optically-thin media using WSINDy | [2510.11840](https://arxiv.org/abs/2510.11840) | unknown | preprint | legacy_unverified |
@@ -216,6 +219,7 @@
 | Imposing Boundary Conditions on Neural Operators via Learned Function Extensions | [2602.04923](https://arxiv.org/abs/2602.04923) | unknown | published | source_checked |
 | Transolver-3: Scaling Up Transformer Solvers to Industrial-Scale Geometries | [2602.04940](https://arxiv.org/abs/2602.04940) | A | published | source_checked |
 | SpectraKAN: Conditioning Spectral Operators | [2602.05187](https://arxiv.org/abs/2602.05187) | A, D | preprint | legacy_unverified |
+| A Fast and Accurate Fourier Neural Operator-Based Surrogate for Melt-Pool Prediction in Laser Processing | [2602.06241](https://arxiv.org/abs/2602.06241) | C, D | preprint | source_checked |
 | Memory-Conditioned Flow-Matching for Stable Autoregressive PDE Rollouts | [2602.06689](https://arxiv.org/abs/2602.06689) | unknown | preprint | legacy_unverified |
 | Physics-Informed Diffusion Models in Spectral Space | [2602.09708](https://arxiv.org/abs/2602.09708) | unknown | published | legacy_unverified |
 | PEST: Physics-Enhanced Swin Transformer for 3D Turbulence Simulation | [2602.10150](https://arxiv.org/abs/2602.10150) | unknown | preprint | legacy_unverified |
@@ -323,6 +327,7 @@
 | Physics-informed operator learning for transferable energy-dissipative microstructure dynamics | [2605.07279](https://arxiv.org/abs/2605.07279) | unknown | preprint | legacy_unverified |
 | When Attention Beats Fourier: Multi-Scale Transformers for PDE Solving on Irregular Domains | [2605.08318](https://arxiv.org/abs/2605.08318) | unknown | preprint | legacy_unverified |
 | A meshfree exterior calculus for generalizable and data-efficient learning of physics from point clouds | [2605.08436](https://arxiv.org/abs/2605.08436) | unknown | accepted | source_checked |
+| Inpainting physics: self-supervised learning for context-driven fluid simulation | [2605.08832](https://arxiv.org/abs/2605.08832) | A, C | preprint | source_checked |
 | CATO: Charted Attention for Neural PDE Operators | [2605.09016](https://arxiv.org/abs/2605.09016) | A, D | preprint | legacy_unverified |
 | Practical Scaling Laws: Converting Compute into Performance in a Data-Constrained World | [2605.09189](https://arxiv.org/abs/2605.09189) | B | preprint | legacy_unverified |
 | DiffATS: Diffusion in Aligned Tensor Space | [2605.09275](https://arxiv.org/abs/2605.09275) | A, D | preprint | source_checked |
@@ -387,7 +392,7 @@
 | Structure-Preserving Neural Surrogates with Tractable Uncertainty Quantification | [2606.11650](https://arxiv.org/abs/2606.11650) | unknown | preprint | legacy_unverified |
 | Spectrally Regularized Latent Flow Matching for Turbulence Generation | [2606.11691](https://arxiv.org/abs/2606.11691) | unknown | preprint | legacy_unverified |
 | HAMNO: A Hierarchical Adaptive Multi-scale Neural Operator with Physics-Informed Learning for Dynamical Systems | [2606.11963](https://arxiv.org/abs/2606.11963) | unknown | preprint | legacy_unverified |
-| Harness In-Context Operator Learning with Chain of Operators | [2606.12318](https://arxiv.org/abs/2606.12318) | C | preprint | legacy_unverified |
+| Chain of Operators: An Inference-Time Harness for In-Context Operator Learning | [2606.12318](https://arxiv.org/abs/2606.12318) | C | preprint | legacy_unverified |
 | Closure-channel identifiability and two-channel recovery in monatomic kinetic normal shocks | [2606.12447](https://arxiv.org/abs/2606.12447) | unknown | preprint | legacy_unverified |
 | Hierarchical Framework of Runaway Electrons using Deep Learning | [2606.12567](https://arxiv.org/abs/2606.12567) | unknown | preprint | legacy_unverified |
 | Machine learning for rarefied gas transport in vacuum and micro/nano systems: promise, pitfalls, and a verification agenda | [2606.14039](https://arxiv.org/abs/2606.14039) | unknown | preprint | legacy_unverified |
@@ -442,8 +447,10 @@
 | Beyond PINNs: A Unified Gauss--Newton and Petrov--Galerkin Framework for Neural and Hybrid PDE Solvers | [2609.20641](https://arxiv.org/abs/2609.20641) | D | preprint | source_checked |
 | How Does Distribution Shift Shape Pretraining Gains in Neural PDE Surrogates? | [2609.20814](https://arxiv.org/abs/2609.20814) | C | preprint | source_checked |
 | PhyMo: A Physical-Field Modality for Multimodal AI4Physics | [2609.27554](https://arxiv.org/abs/2609.27554) | A, D | preprint | source_checked |
+| FlowMLLab: An open-source framework for reproducible computational-fluid-dynamics and scientific-machine-learning experiments | [2609.27975](https://arxiv.org/abs/2609.27975) | B, D | preprint | source_checked |
 | RD-JEPA: Predictive latent pretraining for few-trajectory transfer across reaction--diffusion equations | [2609.29403](https://arxiv.org/abs/2609.29403) | A, C | preprint | source_checked |
 | AutoPDEBench: Benchmarking LLM Auto-Research for Neural PDE Solver Design | [2609.32245](https://arxiv.org/abs/2609.32245) | B, D | preprint | source_checked |
+| Why Directly Learning Periodic Trajectories Can Fail | [2609.32254](https://arxiv.org/abs/2609.32254) | B, D | preprint | source_checked |
 | Stabilizing Autoregressive PDE Foundation Model Rollouts with Event-Triggered Context Healing | [2609.32321](https://arxiv.org/abs/2609.32321) | C, D | preprint | source_checked |
 | Does Transolver really need a Transformer? | [2609.32525](https://arxiv.org/abs/2609.32525) | D | preprint | source_checked |
 | Derivative-Informed Training of Neural Operators On-the-Fly via Sketched Tangent Consistency | [2609.32797](https://arxiv.org/abs/2609.32797) | unknown | accepted | source_checked |
@@ -476,6 +483,7 @@
 | Learnable Splines for Unstructured Neural Operators | [2610.22446](https://arxiv.org/abs/2610.22446) | D | preprint | source_checked |
 | Certified neural approximations for parabolic obstacle problems | [2610.24202](https://arxiv.org/abs/2610.24202) | D | preprint | source_checked |
 | The Segal-Bargmann Transform in Neural Partial Differential Equations | [2610.24497](https://arxiv.org/abs/2610.24497) | D | preprint | source_checked |
+| CIS-Transolver: A neural operator for fine-scale automotive aerodynamic flow prediction | [2610.26337](https://arxiv.org/abs/2610.26337) | C, D | preprint | source_checked |
 | FoundPDE: A generative foundation model for data-driven symbolic discovery of partial differential equations | [2610.26963](https://arxiv.org/abs/2610.26963) | D | preprint | source_checked |
 | RheOPT: Few-Shot Non-Newtonian Flow Prediction via Newtonian Pretraining of RheOFormer | [2610.31465](https://arxiv.org/abs/2610.31465) | C | preprint | source_checked |
 | Beyond Local Accuracy: Benchmarking the Rollout Reliability of PDE Foundation Models | [2610.31935](https://arxiv.org/abs/2610.31935) | B, C | preprint | source_checked |
@@ -484,6 +492,7 @@
 | AMOR: Adaptive Modal Operator Refinement for Operator Learning on Arbitrary Meshes and Irregular 3D Geometries | [2610.37485](https://arxiv.org/abs/2610.37485) | D | preprint | source_checked |
 | HotPOT: Operator Transformer with Heterogeneous Physics Experts for Large-Scale PDE Pre-training | [2610.38218](https://arxiv.org/abs/2610.38218) | A | preprint | source_checked |
 | Learning the Entropic Relaxation: Stable Coarse-Grid Emulation with Neural Discrete Equilibrium | [2611.02458](https://arxiv.org/abs/2611.02458) | unknown | accepted | source_checked |
+| Unsatz: Evaluating Scientific Discovery Without a Given Ansatz | [2611.03713](https://arxiv.org/abs/2611.03713) | B, D | preprint | source_checked |
 | Self-Supervised Learning of Universal Latent Spaces for Operator Learning | [2611.05735](https://arxiv.org/abs/2611.05735) | A, C | preprint | source_checked |
 | Conformal Prediction for Time-Dependent PDEs | [2611.08409](https://arxiv.org/abs/2611.08409) | D | accepted | source_checked |
 | TurtLES: A Large-Scale Benchmark for Turbulent 3D Neural PDE Surrogates | [2611.09567](https://arxiv.org/abs/2611.09567) | unknown | accepted | source_checked |
@@ -494,6 +503,7 @@
 | SUMNO: Spatially Unrolled Multigrid Neural Operator for Fluid Flow Surrogates | [2611.16341](https://arxiv.org/abs/2611.16341) | C, D | preprint | source_checked |
 | DIAGNO: Diagonal Spherical Neural Operators for Heterogeneous Earth Dynamics Modeling | [2611.16356](https://arxiv.org/abs/2611.16356) | C, D | preprint | source_checked |
 | Recurrent Fourier Neural Operator for Event-by-Event Relativistic Hydrodynamics | [2611.16511](https://arxiv.org/abs/2611.16511) | C, D | preprint | source_checked |
+| Learning the Missing Derivative: Neural Multiple-Scattering Operators for Inverse Volume Rendering | [2611.16650](https://arxiv.org/abs/2611.16650) | C, D | preprint | source_checked |
 | Manifold Attracting Flow Matching: Physics-Constrained Sampling via Continuous Geometric Dynamics | [2611.16677](https://arxiv.org/abs/2611.16677) | C, D | preprint | source_checked |
 | ISLA: A Coordinate-Free, Measure-Weighted Transformer for Boundary-Driven PDEs | [2611.17141](https://arxiv.org/abs/2611.17141) | C, D | preprint | source_checked |
 | AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics | [2611.17152](https://arxiv.org/abs/2611.17152) | B | preprint | source_checked |
@@ -528,13 +538,42 @@
 | PhysDial: Adapting Pretrained Video Models for PDE Simulation under Changing Physical Conditions | [2611.23498](https://arxiv.org/abs/2611.23498) | A, C | preprint | source_checked |
 | Machine-learned acceleration of earthquake sequence simulations | [2611.23561](https://arxiv.org/abs/2611.23561) | C, D | preprint | source_checked |
 | A Systematic Analysis of a Small Optimal Subspace for Physics-Informed Neural Networks: $n$-DAS $\subset \mathbb{R}^p$ | [2611.23773](https://arxiv.org/abs/2611.23773) | D | preprint | source_checked |
+| Structure-Preserving Neural Approximation of Convex, Semiconvex, and Quasiconvex Functions | [2611.24325](https://arxiv.org/abs/2611.24325) | B, D | preprint | source_checked |
 | Stable admissible neural classes and convergent physics-informed neural networks | [2611.24355](https://arxiv.org/abs/2611.24355) | D | preprint | source_checked |
 | Thermodynamics of gas giants accreting via shocks: the role of molecular hydrogen dissociation | [2611.24615](https://arxiv.org/abs/2611.24615) | C, D | preprint | source_checked |
 | Measuring and Improving Transfer of Neural Surrogates for Vehicle Aerodynamics | [2611.24843](https://arxiv.org/abs/2611.24843) | B, C | preprint | source_checked |
 | TangentPDE: Learning Local Operator Responses with Sparse Finite-Difference Supervision | [2611.24873](https://arxiv.org/abs/2611.24873) | A, D | preprint | source_checked |
+| Temporal Extrapolation of Elastic Seismic Wave Propagation in Layered Media Using Neural Operators | [2611.25130](https://arxiv.org/abs/2611.25130) | C, D | preprint | source_checked |
 | PDE-State Conditioning for Learned Optimization Using Physics-Informed Neural Networks | [2611.25185](https://arxiv.org/abs/2611.25185) | C, D | preprint | source_checked |
+| When and why can integral constraints improve the accuracy of physics-informed neural networks? | [2611.25515](https://arxiv.org/abs/2611.25515) | B, D | preprint | source_checked |
+| PSTO: A PDE-structured transport operator with shared implicit updates for multiscale CDR systems | [2611.25607](https://arxiv.org/abs/2611.25607) | A, D | preprint | source_checked |
+| GraphEP: A Calibrated Data System and Benchmark for Learning Cardiac Electrophysiology | [2611.26551](https://arxiv.org/abs/2611.26551) | B, D | preprint | source_checked |
+| A Validation-Driven Bilevel Optimization Method for Mesh-Free PDE Solvers and Its Error Analysis | [2611.27347](https://arxiv.org/abs/2611.27347) | B, D | preprint | source_checked |
+| A 3D PINN-Based Framework for Patient-Specific Pulmonary Hemodynamics Using Windkessel Models | [2611.27351](https://arxiv.org/abs/2611.27351) | D | preprint | source_checked |
+| Do DeepONet Trunk-Basis Preconditioners Need Training? | [2611.27582](https://arxiv.org/abs/2611.27582) | B, D | preprint | source_checked |
+| Failure Modes and Data-Efficient Remedies for Transformer-Based Prediction of Viscoplastic Flows | [2611.28267](https://arxiv.org/abs/2611.28267) | B, C | preprint | source_checked |
+| Stochastic climate emulation at reduced cost with ACE2.5-ERA5 | [2611.28315](https://arxiv.org/abs/2611.28315) | A, D | preprint | source_checked |
+| Expressive Shallow Networks for Physics-Informed Learning: Why Curvature-Aware Optimization and FP64 Are Not Enough | [2611.28393](https://arxiv.org/abs/2611.28393) | B, D | preprint | source_checked |
+| WingBench: Benchmarking How AI Agents Search for Better Designs | [2611.28418](https://arxiv.org/abs/2611.28418) | B, D | preprint | source_checked |
+| Transfer Learning and Experience Replay for Automotive Aerodynamic Surrogates | [2611.28435](https://arxiv.org/abs/2611.28435) | B, C | preprint | source_checked |
+| Finite-difference neural policy iteration for high-dimensional degenerate Hamilton--Jacobi equations | [2611.28639](https://arxiv.org/abs/2611.28639) | D | preprint | source_checked |
+| Random Projection Neural Networks for Phase-Field Models: Model Reformulation, Scaling, and Network Architecture | [2611.28859](https://arxiv.org/abs/2611.28859) | D | preprint | source_checked |
+| Learning the Boltzmann Collision Operator with Structural Constraints for Fast Kinetic Simulation | [2611.28864](https://arxiv.org/abs/2611.28864) | A, D | preprint | source_checked |
+| Learning Land-Surface Hydrology World Model from Satellite Observations | [2611.28963](https://arxiv.org/abs/2611.28963) | C, D | preprint | source_checked |
+| A Hyper-Reduced Reduced Order Model Built From Streaming Tensor Train Data | [2611.29190](https://arxiv.org/abs/2611.29190) | D | preprint | source_checked |
+| Hybrid state-space and attention neural operators for nonlinear structural dynamics under environmental loading | [2611.29334](https://arxiv.org/abs/2611.29334) | C, D | preprint | source_checked |
+| Beyond PINNs: Boundary-Enriched Holomorphic Networks for Laplace Problems | [2611.29922](https://arxiv.org/abs/2611.29922) | B, D | preprint | source_checked |
+| IADR: Interface-Augmented Neural Operator for Phase-Field Mean-Curvature Flow | [2611.30153](https://arxiv.org/abs/2611.30153) | C, D | preprint | source_checked |
+| FMSNO: Scaling Surface Neural Operators by Learned Flow Matching Reparametrisation | [2611.30341](https://arxiv.org/abs/2611.30341) | C, D | preprint | source_checked |
+| Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates | [2611.31211](https://arxiv.org/abs/2611.31211) | B, D | preprint | source_checked |
 | GeoCANO: A Geometry-Conditioned Adaptive Neural Operator for Physical-Field Prediction on Varying Domains | [2611.31274](https://arxiv.org/abs/2611.31274) | C, D | preprint | source_checked |
+| Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization | [2611.31479](https://arxiv.org/abs/2611.31479) | A, C | preprint | source_checked |
+| Diagnosing Epistemic Uncertainty in Neural Operators: Effects of Initialization, Discretization, and Function Sampling | [2611.31526](https://arxiv.org/abs/2611.31526) | B, C | preprint | source_checked |
+| Neural-operator acceleration of bidirectional phonon Boltzmann-Fourier coupling for multiscale heat transport in silicon fin arrays | [2611.31542](https://arxiv.org/abs/2611.31542) | C, D | preprint | source_checked |
+| Multi-agent System for Automatic Discovery of Pareto-optimal Meta-solvers for PDEs | [2611.31611](https://arxiv.org/abs/2611.31611) | B, D | preprint | source_checked |
+| Anchoring VAE Fine-Tuning to Its Latent Diffusion Prior | [2611.31651](https://arxiv.org/abs/2611.31651) | C, D | preprint | source_checked |
 | Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models | [2611.37497](https://arxiv.org/abs/2611.37497) | unknown | accepted | source_checked |
+| APPv2: Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and Hull Pressure | [2612.11789](https://arxiv.org/abs/2612.11789) | A, D | preprint | source_checked |
 | Multistage physics informed neural network for solving coupled multiphysics problems in material degradation and fluid dynamics | [10.1007/s00366-025-02174-4](https://doi.org/10.1007/s00366-025-02174-4) | unknown | published | legacy_unverified |
 | Parametric phase-field brittle fracture computations with convolutional Fourier neural operators | [10.1007/s00466-026-02858-8](https://doi.org/10.1007/s00466-026-02858-8) | unknown | published | source_checked |
 | Deep orthogonal decomposition: a continuously adaptive neural network approach to model order reduction of parametrized partial differential equations | [10.1007/s10444-026-10295-7](https://doi.org/10.1007/s10444-026-10295-7) | unknown | published | source_checked |
