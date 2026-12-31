@@ -4,7 +4,7 @@
 
 [论文目录](docs/PAPER_CATALOG.md) · [重点论文对照](docs/RESEARCH_COMPARISON.md) · [全部日报与周报](docs/DIGEST_INDEX.md) · [操作说明](docs/OPERATIONS.md)
 
-当前注册表 **631** 条；去重集 **520** 个 arXiv ID；**8** 项待核验冲突。历史发表状态为记录中的声明，核验程度见各条目。
+当前注册表 **674** 条；去重集 **563** 个 arXiv ID；**8** 项待核验冲突。历史发表状态为记录中的声明，核验程度见各条目。
 
 ## 最新日报
 
@@ -12,6 +12,7 @@
 
 | 日期 | 报告 |
 |---|---|
+| 2026-12-31 | [PDE-FM-日报-20261231.md](digests/PDE-FM-日报-20261231.md) |
 | 2026-12-30 | [PDE-FM-日报-20261230.md](digests/PDE-FM-日报-20261230.md) |
 | 2026-12-29 | [PDE-FM-日报-20261229.md](digests/PDE-FM-日报-20261229.md) |
 | 2026-11-14 | [PDE-FM-日报-20261114.md](digests/PDE-FM-日报-20261114.md) |
@@ -23,7 +24,6 @@
 | 2026-11-08 | [PDE-FM-日报-20261108.md](digests/PDE-FM-日报-20261108.md) |
 | 2026-11-07 | [PDE-FM-日报-20261107.md](digests/PDE-FM-日报-20261107.md) |
 | 2026-11-06 | [PDE-FM-日报-20261106.md](digests/PDE-FM-日报-20261106.md) |
-| 2026-11-05 | [PDE-FM-日报-20261105.md](digests/PDE-FM-日报-20261105.md) |
 
 <!-- DIGEST_END -->
 
