@@ -6,6 +6,7 @@
 
 | 日期 | 日报 | 原报告入选数 |
 |---|---|---:|
+| 2027-01-01 | [PDE-FM-日报-20270101.md](../digests/PDE-FM-日报-20270101.md) | unknown |
 | 2026-12-31 | [PDE-FM-日报-20261231.md](../digests/PDE-FM-日报-20261231.md) | unknown |
 | 2026-12-30 | [PDE-FM-日报-20261230.md](../digests/PDE-FM-日报-20261230.md) | unknown |
 | 2026-12-29 | [PDE-FM-日报-20261229.md](../digests/PDE-FM-日报-20261229.md) | unknown |
