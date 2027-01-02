@@ -125,7 +125,7 @@ def fetch_page(query, offset):
     params = urlencode({"search_query": query, "start": offset, "max_results": PAGE_SIZE,
                         "sortBy": "lastUpdatedDate", "sortOrder": "descending"})
     request = Request(f"https://export.arxiv.org/api/query?{params}", headers={"User-Agent": f"PDEPaperTrack/1.0 (+{REPO})"})
-    for attempt in range(2):
+    for attempt in range(4):
         time.sleep(3)
         try:
             with urlopen(request, timeout=30) as response:
@@ -134,14 +134,17 @@ def fetch_page(query, offset):
                     raise ValueError("arXiv page exceeded 8 MB")
                 return ET.fromstring(data)
         except HTTPError as error:
-            delay = error.headers.get("Retry-After", "10")
-            if attempt or error.code not in {429, 500, 502, 503, 504} or not delay.isdecimal() or int(delay) > 60:
+            if attempt == 3 or error.code not in {429, 500, 502, 503, 504}:
                 raise
-            time.sleep(int(delay))
+            retry_after = error.headers.get("Retry-After", "") if error.headers else ""
+            delay = int(retry_after) if retry_after.isdecimal() else 10 * (2 ** attempt)
+            if delay > 120:
+                raise
+            time.sleep(delay)
         except (URLError, TimeoutError):
-            if attempt:
+            if attempt == 3:
                 raise
-            time.sleep(10)
+            time.sleep(10 * (2 ** attempt))
 
 
 def atom(entry, name):
